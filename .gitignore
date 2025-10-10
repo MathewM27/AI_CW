@@ -1,7 +1,7 @@
 # Dataset folders (large image files)
 dataset_aug/
-
-
+data/
+images/
 # Model files and training outputs
 *.pt
 *.pth
