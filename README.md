@@ -1,46 +1,76 @@
-## Project Overview
+# Office Goods Classification & Detection
 
-This project focuses on creating a model that performs  object detection of common office/desk items using computer vision. The goal is to have trained model that recognizes the object listed from webcam and uploaded image.
+This project classifies and detects office items (monitor, keyboard, mouse, laptop, notebook, pen, water bottle, coffee mug) using Baseline CNN, Transfer Learning CNN, and YOLOv8.
 
-### 1. Data Collection
+---
 
-- **Online Data Sourcing**: Collected images from various online sources for 8 object categories:
+## 📦 Main Libraries Used
 
-   - Laptop
-   - Monitor
-   - Keyboard
-   - Mouse
-   - Notebook
-   - Pen
-   - Coffee Mug
-   - Water Bottle
+- **numpy**
+- **pandas**
+- **matplotlib**
+- **seaborn**
+- **opencv-python**
+- **Pillow**
+- **scikit-image**
+- **albumentations**
+- **tensorflow / keras**
+- **ultralytics** (YOLOv8)
+- **ipywidgets**
+- **streamlit**
 
-- **Custom Photography**: Currently capturing additional images to supplement the dataset
-- **Image Extraction**: Processed and extracted objects from background images for better training data
+---
 
-### 2. Data Processing Pipeline
+## 🚀 How to Run
 
-#### Initial Challenges with OpenCV
+### 1. Install Requirements
 
-- **Issue**: Encountered failures when loading certain images using `cv2.imread()`
-- **Root Cause**: Images with transparent backgrounds, RGBA formats, and extracted objects without solid backgrounds were incompatible
+```bash
+pip install numpy pandas matplotlib seaborn opencv-python pillow scikit-image albumentations tensorflow ultralytics streamlit ipywidgets
+```
 
-#### Solution: PIL Integration
+### 2. Prepare Dataset
 
-- **Resolution**: Implemented PIL (Python Imaging Library) for robust image handling
-- **Benefits**:
-   - Better support for various image formats (PNG with transparency, RGBA, etc.)
-   - Automatic transparency handling by adding white backgrounds
-   - More reliable image loading across different file types
+- Place your images in `data/images/<class_name>/`.
+- Run the notebook (`cw.ipynb`) to preprocess, augment, and train models.
 
-####  Image processing pipeline implmented and update
+### 3. Train Models
 
-- Utilities to visualize distributions (width / height histograms) and sample side-by-side images to confirm sizes.
-- Added letterbox resizing to produce two standardized datasets:
-  - CNN dataset: 224x224 (preserve aspect ratio + pad white)
-  - YOLO dataset: 640x640 (preserve aspect ratio + pad white)
-- Applied CLAHE (histogram equalization) to improve contrast for the CNN dataset.
-- Added augmentation pipeline (Albumentations) to expand CNN and YOLO datasets:
-  - horizontal flip, brightness/contrast, small rotations, shift/scale/rotate, gaussian blur
-  - configurable augmentations per image (default used = 2)
-
+- Run `cw.ipynb` step-by-step to:
+  - Balance and augment dataset
+  - Train Baseline CNN and Transfer Learning CNN
+  - Train YOLOv8 classifier
+
+### 4. Run Streamlit App
+
+```bash
+streamlit run model_tester.py
+```
+
+- This launches a web interface for uploading images and testing all three models.
+
+---
+
+## 🧪 Test Models
+
+- Use `model_tester.py` (Streamlit app) to:
+  - Upload an image
+  - See predictions from Baseline CNN, Transfer Learning CNN, and YOLOv8 side-by-side
+
+---
+
+## 📁 Files
+
+- `cw.ipynb` — Main notebook for training and evaluation
+- `model_tester.py` — Streamlit app for interactive model testing
+- `models/` — Saved models and class names
+- `data/` — Dataset and processed images
+
+---
+
+## 💡 Notes
+
+- Make sure all required models (`.h5` for CNNs, `.pt` for YOLO) and class name files (`.npy`) are present in the `models/` folder.
+- For best results, run on a machine with GPU support for TensorFlow and YOLO.
+
+---

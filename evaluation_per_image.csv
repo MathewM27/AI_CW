@@ -1,0 +1,601 @@
+filepath,true_label,baseline_pred,baseline_conf,transfer_pred,transfer_conf,yolo_pred,yolo_conf
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 095602mmmmmmm.png,Coffee Mug,Notebook,0.82156914,Coffee Mug,0.99971586,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 0956230000.png,Coffee Mug,Notebook,0.4503291,Coffee Mug,0.9997379,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 0956360000000.png,Coffee Mug,Water bottle,0.48408777,Coffee Mug,0.99999666,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 100347sssssssssss.png,Coffee Mug,Coffee Mug,0.99247956,Coffee Mug,0.999998,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 101032nnnnnnnnnnnn.png,Coffee Mug,Coffee Mug,0.9544543,Coffee Mug,0.993588,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 101732vvvvvvvvvv.png,Coffee Mug,Coffee Mug,0.9971577,Coffee Mug,0.99999917,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 102140mmmmmmmmmmmmmmmmmmm.png,Coffee Mug,Coffee Mug,0.8277589,Coffee Mug,0.9999975,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 102502djfjsjfd.png,Coffee Mug,Coffee Mug,0.9980724,Coffee Mug,0.99999964,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 103548ppppppppp.png,Coffee Mug,Coffee Mug,0.95345014,Coffee Mug,0.9999925,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\Screenshot 2022-03-30 104615mmmmmmmmmmmm.png,Coffee Mug,Coffee Mug,0.73205346,Coffee Mug,0.99202514,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\awa.png,Coffee Mug,Coffee Mug,0.65957767,Monitor,0.35623804,Coffee Mug,0.9996477365493774
+data/cnn_test/test\Coffee Mug\images (1).jpg,Coffee Mug,Coffee Mug,0.74827856,Coffee Mug,0.99995494,Coffee Mug,0.9999971389770508
+data/cnn_test/test\Coffee Mug\images (1).png,Coffee Mug,Coffee Mug,0.7934469,Coffee Mug,0.9988374,Coffee Mug,0.9999890327453613
+data/cnn_test/test\Coffee Mug\images (10).png,Coffee Mug,Coffee Mug,0.9666832,Coffee Mug,0.99999905,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (100).jpg,Coffee Mug,Coffee Mug,0.8742748,Mouse,0.5835718,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (14).png,Coffee Mug,Notebook,0.9150118,Coffee Mug,0.9998305,Coffee Mug,0.9999723434448242
+data/cnn_test/test\Coffee Mug\images (30).jpg,Coffee Mug,Coffee Mug,0.98935074,Coffee Mug,0.9988939,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (34).jpg,Coffee Mug,Coffee Mug,0.98446864,Coffee Mug,0.99992466,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\images (37).jpg,Coffee Mug,Monitor,0.5702658,Coffee Mug,0.99867475,Coffee Mug,0.9999997615814209
+data/cnn_test/test\Coffee Mug\images (39).jpg,Coffee Mug,Coffee Mug,0.88739705,Coffee Mug,0.99998426,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (40).jpg,Coffee Mug,Coffee Mug,0.971126,Coffee Mug,0.9997967,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (45).jpg,Coffee Mug,Coffee Mug,0.9995486,Coffee Mug,0.99999917,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (5).png,Coffee Mug,Coffee Mug,0.9268879,Coffee Mug,0.9999993,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (57).jpg,Coffee Mug,Coffee Mug,0.9972006,Coffee Mug,0.99996936,Coffee Mug,0.9999949932098389
+data/cnn_test/test\Coffee Mug\images (63).jpg,Coffee Mug,Coffee Mug,0.9964456,Coffee Mug,0.9999969,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (65).jpg,Coffee Mug,Coffee Mug,0.995749,Coffee Mug,0.99999964,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (80).jpg,Coffee Mug,Coffee Mug,0.99558395,Coffee Mug,0.9999522,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (84).jpg,Coffee Mug,Coffee Mug,0.9878115,Coffee Mug,0.9999968,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (91).jpg,Coffee Mug,Coffee Mug,0.9995486,Coffee Mug,0.99999917,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (94).jpg,Coffee Mug,Coffee Mug,0.98199284,Coffee Mug,0.9999933,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (95).jpg,Coffee Mug,Coffee Mug,0.8143686,Coffee Mug,0.999944,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images (97).jpg,Coffee Mug,Coffee Mug,0.98547226,Coffee Mug,0.9999974,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T093740.010.jpg,Coffee Mug,Coffee Mug,0.9894147,Coffee Mug,0.99999607,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T093740.071.jpg,Coffee Mug,Coffee Mug,0.9701845,Coffee Mug,0.99999774,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094243.292.jpg,Coffee Mug,Coffee Mug,0.951849,Coffee Mug,0.9999852,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094243.358.jpg,Coffee Mug,Coffee Mug,0.8819413,Coffee Mug,0.99998176,Coffee Mug,0.9996601343154907
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094243.378.jpg,Coffee Mug,Coffee Mug,0.812966,Coffee Mug,0.99999976,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094243.440.jpg,Coffee Mug,Coffee Mug,0.96241176,Coffee Mug,0.9999988,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094707.479.jpg,Coffee Mug,Mouse,0.40936813,Coffee Mug,0.999995,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094707.487.jpg,Coffee Mug,Coffee Mug,0.9787185,Coffee Mug,0.99985087,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T094707.493.jpg,Coffee Mug,Pen,0.3366325,Coffee Mug,0.99384224,Coffee Mug,0.9816038608551025
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T103924.651.jpg,Coffee Mug,Coffee Mug,0.9964456,Coffee Mug,0.9999969,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T103924.658.jpg,Coffee Mug,Coffee Mug,0.9877551,Coffee Mug,0.961031,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T103924.755.jpg,Coffee Mug,Coffee Mug,0.9972006,Coffee Mug,0.99996936,Coffee Mug,0.9999949932098389
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T103924.784.jpg,Coffee Mug,Coffee Mug,0.99418527,Coffee Mug,0.99996674,Coffee Mug,0.9999985694885254
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T104112.205.jpg,Coffee Mug,Coffee Mug,0.91500145,Coffee Mug,0.99990356,Coffee Mug,0.9986112117767334
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T104221.095.jpg,Coffee Mug,Mouse,0.51990753,Coffee Mug,0.9999958,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T104257.943.jpg,Coffee Mug,Coffee Mug,0.8825661,Coffee Mug,0.9719877,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T104352.855.jpg,Coffee Mug,Coffee Mug,0.94513583,Coffee Mug,0.995659,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\images - 2022-03-30T104353.113.jpg,Coffee Mug,Coffee Mug,0.7369788,Coffee Mug,0.99999964,Coffee Mug,0.9999922513961792
+data/cnn_test/test\Coffee Mug\mug10_png.rf.6c65a1d82ddea3f25531cd4fe90b8963.jpg,Coffee Mug,Coffee Mug,0.6477661,Coffee Mug,0.9999951,Coffee Mug,0.9999997615814209
+data/cnn_test/test\Coffee Mug\mug11_png.rf.dc841c1c6e318c4c527ffe3a799b6968.jpg,Coffee Mug,Coffee Mug,0.90056336,Coffee Mug,0.97865045,Coffee Mug,0.9999946355819702
+data/cnn_test/test\Coffee Mug\mug12_png.rf.30bc337d21d9f9fd47c815f945b8a690.jpg,Coffee Mug,Laptop,0.44969895,Coffee Mug,0.9895718,Coffee Mug,0.9999983310699463
+data/cnn_test/test\Coffee Mug\mug13_png.rf.66433d474e6400ab8cfc65c712d54bf8.jpg,Coffee Mug,Mouse,0.91697526,Coffee Mug,0.99970263,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug15_png.rf.b352a9abdb717c253b920eab3528f9e9.jpg,Coffee Mug,Coffee Mug,0.92455983,Coffee Mug,0.6805775,Coffee Mug,0.9998465776443481
+data/cnn_test/test\Coffee Mug\mug17.png,Coffee Mug,Coffee Mug,0.7883107,Coffee Mug,0.9998325,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\mug17_png.rf.ca519437ac96a1f891212e66f1c3b0c2.jpg,Coffee Mug,Coffee Mug,0.6936025,Coffee Mug,0.9994479,Coffee Mug,0.9999556541442871
+data/cnn_test/test\Coffee Mug\mug18_png.rf.ed7ea61b584cd0705428fec2c8bb0c76.jpg,Coffee Mug,Monitor,0.3155965,Coffee Mug,0.99962175,Coffee Mug,0.9999858140945435
+data/cnn_test/test\Coffee Mug\mug19.jpeg,Coffee Mug,Coffee Mug,0.99047464,Coffee Mug,0.9999968,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug2.png,Coffee Mug,Coffee Mug,0.99821633,Coffee Mug,0.9999999,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug21.png,Coffee Mug,Coffee Mug,0.60450804,Coffee Mug,0.9998667,Coffee Mug,0.9999971389770508
+data/cnn_test/test\Coffee Mug\mug22_png.rf.7e693bf183c75bac87a61e4082b801ae.jpg,Coffee Mug,Coffee Mug,0.8122035,Coffee Mug,0.99987173,Coffee Mug,0.9983000159263611
+data/cnn_test/test\Coffee Mug\mug23_png.rf.e5fec36356ee60052e5a255d63e66162.jpg,Coffee Mug,Coffee Mug,0.43580323,Coffee Mug,0.9753381,Coffee Mug,0.9999585151672363
+data/cnn_test/test\Coffee Mug\mug27_jpeg.rf.1ee8f7476500780d71adb911fa795956.jpg,Coffee Mug,Coffee Mug,0.7633829,Coffee Mug,0.99980277,Coffee Mug,0.9999995231628418
+data/cnn_test/test\Coffee Mug\mug2_png.rf.2ee67bf0912d575b51f681840de65c41.jpg,Coffee Mug,Coffee Mug,0.9944167,Coffee Mug,0.9999994,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug2_png.rf.d4addb9360f330314939869fcc18d030.jpg,Coffee Mug,Coffee Mug,0.9986021,Coffee Mug,0.99999964,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug3_png.rf.508a855c1be4b72cae7e5e4b771b4eba.jpg,Coffee Mug,Coffee Mug,0.936029,Coffee Mug,0.99980277,Coffee Mug,0.9999829530715942
+data/cnn_test/test\Coffee Mug\mug5_png.rf.7a136952029f0bfb3b33f9838b43e50b.jpg,Coffee Mug,Coffee Mug,0.6475212,Coffee Mug,0.9492265,Coffee Mug,0.9999661445617676
+data/cnn_test/test\Coffee Mug\mug6_png.rf.4c08cfc2eaafa085aca461fe7d6bafac.jpg,Coffee Mug,Coffee Mug,0.9922575,Coffee Mug,0.9999993,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug6_png.rf.ea54b2990742cb7d0eea26de4aa5e16b.jpg,Coffee Mug,Coffee Mug,0.9793783,Coffee Mug,0.99999785,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug9.png,Coffee Mug,Coffee Mug,0.9700543,Coffee Mug,0.9999931,Coffee Mug,1.0
+data/cnn_test/test\Coffee Mug\mug9_png.rf.777139736d28fe06a138ff9958cbaf6b.jpg,Coffee Mug,Coffee Mug,0.9052098,Coffee Mug,0.9870908,Coffee Mug,0.9995020627975464
+data/cnn_test/test\Coffee Mug\sdads - Copy.png,Coffee Mug,Coffee Mug,0.64358747,Coffee Mug,0.9988651,Coffee Mug,0.9999998807907104
+data/cnn_test/test\Coffee Mug\ssssssssssssss - Copy.png,Coffee Mug,Coffee Mug,0.99760497,Coffee Mug,0.999997,Coffee Mug,0.9999974966049194
+data/cnn_test/test\Coffee Mug\zxxxxxxxxxxxxxxxxxxxxxxxxxxxx - Copy.png,Coffee Mug,Coffee Mug,0.96040463,Coffee Mug,0.9999769,Coffee Mug,1.0
+data/cnn_test/test\Keyboard\000216696_bowhead_jpg.rf.4a7432f8617d3ccd7f170cb251bb3163.jpg,Keyboard,Keyboard,0.99999964,Keyboard,0.999173,Keyboard,0.9999788999557495
+data/cnn_test/test\Keyboard\1309360597462099_jpg.rf.66e93a8e96292185dd3b5453d778a568.jpg,Keyboard,Keyboard,0.99735874,Keyboard,0.9990716,Keyboard,0.9997448325157166
+data/cnn_test/test\Keyboard\15179407541504840-jpg-gallery-big-iext53317928_jpg.rf.646f9ed5ff10689e801a5bfa35b6aed2.jpg,Keyboard,Keyboard,0.97667855,Keyboard,0.9999999,Keyboard,0.9999978542327881
+data/cnn_test/test\Keyboard\3516092-40_jpg.rf.d4d36c1844ca7b47cd18e0e52d2014a9.jpg,Keyboard,Keyboard,0.8388658,Keyboard,0.9999682,Keyboard,1.0
+data/cnn_test/test\Keyboard\43082-970_jpg.rf.ad88fcfae26bfdbd0e88f966eac2ebae.jpg,Keyboard,Keyboard,0.9991517,Keyboard,0.9998747,Keyboard,0.9999946355819702
+data/cnn_test/test\Keyboard\450_1000_jpg.rf.3ebd6d2e75e3cade9f8b1f2552f24fd8.jpg,Keyboard,Keyboard,0.9999989,Keyboard,0.99998486,Keyboard,0.9999275207519531
+data/cnn_test/test\Keyboard\51HbMlTip8L_jpg.rf.0760f60838be5704e0ee6bf12d7747b2.jpg,Keyboard,Keyboard,1.0,Keyboard,0.99860436,Keyboard,0.9999964237213135
+data/cnn_test/test\Keyboard\51QUDw-0SmL-_AC__jpg.rf.af42fab63c96ffad3a0f013737765819.jpg,Keyboard,Keyboard,0.9787289,Keyboard,0.99999595,Keyboard,0.9992855191230774
+data/cnn_test/test\Keyboard\61Rp1Z46lEL-_SL1500__jpg.rf.e3cb91c3ea9d2f24b0f620d595ac4bbe.jpg,Keyboard,Keyboard,0.9999999,Keyboard,1.0,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\61X8dpahw0L-_AC_SS450__jpg.rf.d0ac6aaac7dd45d32e9d312907ad8deb.jpg,Keyboard,Keyboard,0.99946076,Keyboard,0.99999833,Keyboard,1.0
+data/cnn_test/test\Keyboard\62389a291c98b4697cb4ae05_Untitled-1_jpg.rf.3fcf8e4f3dce4ae605136ad34cf193af.jpg,Keyboard,Keyboard,0.9927343,Keyboard,0.99890494,Keyboard,0.9998993873596191
+data/cnn_test/test\Keyboard\6483083_sd_jpg.rf.a823413740708311d00e31f093ad10ba.jpg,Keyboard,Keyboard,0.99999905,Keyboard,0.9639583,Keyboard,1.0
+data/cnn_test/test\Keyboard\710xZexM4sL-_AC_SY355__jpg.rf.53c443a2c75b0166a9ebab72363d234e.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999993,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\97655_jpg.rf.7075b7900079fd791b5eec549855b924.jpg,Keyboard,Keyboard,0.6500367,Keyboard,0.99822897,Keyboard,0.999631404876709
+data/cnn_test/test\Keyboard\Bc1VUHyAJzIZWzGSqUOZlu2j26n7pypYbxdFrqFa-ws_jpg.rf.8f3386f8fc1a2e20ee44db13a46329e3.jpg,Keyboard,Keyboard,0.6468849,Keyboard,0.99999845,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\CP-LOGITECH-920-008860-1_jpg.rf.12cb8bd052c604606cb09dc8c60316cf.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999993,Keyboard,0.9999110698699951
+data/cnn_test/test\Keyboard\Cherry-165-GMK-PBT-ANSI-61-64-68-84-96-MX-jpg_Q90-jpg__jpg.rf.8a786d9179f258b0efb0c3deef597125.jpg,Keyboard,Keyboard,0.99999714,Keyboard,0.99999917,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\Cherry_G80_8113_Main_jpg.rf.525b1d14fb15ccb5424e9dfe46cdac92.jpg,Keyboard,Keyboard,0.9985776,Keyboard,0.9999676,Keyboard,1.0
+data/cnn_test/test\Keyboard\Cherry_G80_8113_Main_jpg.rf.e648e026803750df1f0cad9ec719c9d3.jpg,Keyboard,Keyboard,0.9999095,Keyboard,0.99999595,Keyboard,1.0
+data/cnn_test/test\Keyboard\D_NQ_NP_617537-MLA43281491236_082020-O_jpg.rf.6c95121283b684378e75798a0662f0ad.jpg,Keyboard,Keyboard,0.99996424,Keyboard,0.9996996,Keyboard,1.0
+data/cnn_test/test\Keyboard\D_NQ_NP_641283-MLA42076731708_062020-O_jpg.rf.f6fdc142b6536cfe0a5afdec09326e59.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999976,Keyboard,1.0
+data/cnn_test/test\Keyboard\Delux-DL-k6000-single-keyboard-usb-keyboard-ultra-thin-waterproof-Free-Shipping-jpg_Q90-jpg__jpg.rf.8c6aa28c73ca6c852206f896a723515f.jpg,Keyboard,Keyboard,0.9999064,Keyboard,0.99999785,Keyboard,1.0
+data/cnn_test/test\Keyboard\H07ab59d7d35e4a1a8d4f1fa938a45867l_jpg.rf.238da66cddf40b50d6e1d8f43a4de02d.jpg,Keyboard,Keyboard,0.9941109,Keyboard,0.9999988,Keyboard,0.9999971389770508
+data/cnn_test/test\Keyboard\H10e1104f4a2843de8e08c1e5fb1e3669J_jpg.rf.27e66b0209e3fab60d629e74633a3276.jpg,Keyboard,Keyboard,0.92319953,Keyboard,0.99999404,Keyboard,1.0
+data/cnn_test/test\Keyboard\H10e1104f4a2843de8e08c1e5fb1e3669J_jpg.rf.2d82d0e9804ee19b3e0267d5181cbe9b.jpg,Keyboard,Coffee Mug,0.4692497,Keyboard,0.999335,Keyboard,1.0
+data/cnn_test/test\Keyboard\Keyboard_418.jpg,Keyboard,Keyboard,0.94095665,Laptop,0.56943566,Coffee Mug,0.9999455213546753
+data/cnn_test/test\Keyboard\Keyboard_423.jpg,Keyboard,Keyboard,0.9868217,Keyboard,0.99999964,Keyboard,0.9984945058822632
+data/cnn_test/test\Keyboard\Keyboard_428.jpg,Keyboard,Keyboard,0.9997422,Keyboard,0.999985,Keyboard,1.0
+data/cnn_test/test\Keyboard\Keyboard_432.jpg,Keyboard,Keyboard,0.9999995,Keyboard,0.9999988,Keyboard,0.9996529817581177
+data/cnn_test/test\Keyboard\Keyboard_448.jpg,Keyboard,Keyboard,0.91722965,Keyboard,0.9999161,Keyboard,0.9990003705024719
+data/cnn_test/test\Keyboard\Keyboard_452.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9995134,Keyboard,1.0
+data/cnn_test/test\Keyboard\Keyboard_453.jpg,Keyboard,Keyboard,0.9983425,Keyboard,0.99999976,Keyboard,1.0
+data/cnn_test/test\Keyboard\Keyboard_454.jpg,Keyboard,Keyboard,0.9999198,Keyboard,0.9999987,Keyboard,0.9999994039535522
+data/cnn_test/test\Keyboard\Keyboard_456.jpg,Keyboard,Coffee Mug,0.39978787,Keyboard,0.99968565,Coffee Mug,0.9078654050827026
+data/cnn_test/test\Keyboard\Keyboard_459.jpg,Keyboard,Keyboard,1.0,Keyboard,0.99999833,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\Keyboard_464.jpg,Keyboard,Keyboard,0.60946137,Keyboard,0.9999865,Keyboard,0.9999997615814209
+data/cnn_test/test\Keyboard\Keyboard_469.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999982,Keyboard,0.7223670482635498
+data/cnn_test/test\Keyboard\Keyboard_475.jpg,Keyboard,Laptop,0.9737178,Keyboard,0.9880409,Laptop,0.9968289732933044
+data/cnn_test/test\Keyboard\Keyboard_481.jpg,Keyboard,Keyboard,0.99622226,Keyboard,0.9999993,Keyboard,0.9999991655349731
+data/cnn_test/test\Keyboard\Keyboard_486.jpg,Keyboard,Keyboard,0.29502457,Keyboard,0.9919551,Keyboard,0.999864935874939
+data/cnn_test/test\Keyboard\Keyboard_490.jpg,Keyboard,Coffee Mug,0.53763044,Keyboard,0.9999958,Keyboard,0.9999815225601196
+data/cnn_test/test\Keyboard\Keyboard_492.jpg,Keyboard,Keyboard,0.99999976,Keyboard,0.99989927,Keyboard,0.9983848333358765
+data/cnn_test/test\Keyboard\Keyboard_496.jpg,Keyboard,Keyboard,0.9998987,Keyboard,1.0,Keyboard,0.9999992847442627
+data/cnn_test/test\Keyboard\Metoo-Teclado-mec-nico-87-teclas-interruptor-azul-Gaming-para-Tablet-escritorio-ruso-pegatina-jpg_Q90-jpg__jpg.rf.6960608812a39d8fc11a3211c487edb0.jpg,Keyboard,Keyboard,0.9999999,Keyboard,0.9981375,Keyboard,0.9999997615814209
+data/cnn_test/test\Keyboard\Nuclear_Data_1_jpg.rf.7bffdb0a616d2333aefd07f60376490e.jpg,Keyboard,Keyboard,0.9999999,Keyboard,0.99999166,Keyboard,0.9999929666519165
+data/cnn_test/test\Keyboard\Quantum-Qhmpl-7309-Usb-Desktop-SDL854316399-1-5a5f6_jpg.rf.d12d852614b2836f9b38dbd842bb479c.jpg,Keyboard,Keyboard,0.9996741,Keyboard,0.9980726,Keyboard,0.9999978542327881
+data/cnn_test/test\Keyboard\Razer-Huntsman-Mini_02_jpg.rf.1c6430e59d738007289cde3e5d6d2651.jpg,Keyboard,Keyboard,0.7018267,Keyboard,0.99999416,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\TOFU-84-uk-ad-type-c-klawiatura-mechaniczna-dla-WIN-MACos-aluminiowa-p-yta-Case-z-jpg_Q90-jpg__jpg.rf.c6bbc09fb607104000b9c14bbc415b65.jpg,Keyboard,Keyboard,0.9990207,Keyboard,0.9999789,Keyboard,1.0
+data/cnn_test/test\Keyboard\Teclas-de-estilo-japon-s-dise-o-de-Mar-de-Coral-azul-blanco-y-rojo-para-jpg_Q90-jpg__jpg.rf.8101c0b773040beb4b2015bd9fc885cc.jpg,Keyboard,Monitor,0.29604372,Keyboard,0.9920101,Keyboard,0.9999997615814209
+data/cnn_test/test\Keyboard\Wooting-two-HE-main_jpg.rf.29da31b1ea74feb05da2f27b871d7b6f.jpg,Keyboard,Keyboard,0.48171055,Keyboard,0.99948466,Keyboard,0.9982033967971802
+data/cnn_test/test\Keyboard\Wooting-two-HE-main_jpg.rf.d09149d6dda2f51609f415d54bbfbf1a.jpg,Keyboard,Keyboard,0.9863675,Keyboard,0.8470674,Keyboard,0.979967474937439
+data/cnn_test/test\Keyboard\c2640380ed1c7e05a3f92304e628b6919247d90a_original_jpg.rf.ed67d5e4ecd9ff00d39d8abadf9a54e2.jpg,Keyboard,Keyboard,0.984195,Keyboard,0.9999975,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\circle-cg-metalloit-x-semi-mechanical-keyboard-500x500_jpg.rf.40cfdc577c021a5cfda45fa195c2892c.jpg,Keyboard,Keyboard,0.99999976,Keyboard,0.9998925,Keyboard,1.0
+data/cnn_test/test\Keyboard\circle-key-board-adroit-rgb-500x500_jpg.rf.40bf6d1483675a3d78e2799ac38990ba.jpg,Keyboard,Keyboard,0.9999794,Keyboard,0.995832,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\compact-mechanical-keyboard-1649084922663_jpg.rf.d5547a0549e20ae04ab239276977aaf7.jpg,Keyboard,Keyboard,0.9998235,Keyboard,0.99911386,Keyboard,0.9971728324890137
+data/cnn_test/test\Keyboard\comprar-teclado-lector-dnie-tarjetas-inteligentes-usb-scr339_jpg.rf.e4b50faca7d8fae37ab68c991a817f6f.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999931,Keyboard,0.9977213740348816
+data/cnn_test/test\Keyboard\fantech-k613l-black-usb-wired-gaming-11594471083_jpg.rf.63882d5111a7a25cc0fe23e3a94c3092.jpg,Keyboard,Keyboard,0.95396465,Keyboard,0.9999602,Keyboard,0.9999927282333374
+data/cnn_test/test\Keyboard\fantech-k613l-black-usb-wired-gaming-11594471083_jpg.rf.8faba45f8bd519e45ebd2afeb0e03f53.jpg,Keyboard,Keyboard,0.9998996,Keyboard,0.9999999,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\fe705baa2e5e02ffc5c047bb76c6bc80-hi_jpg.rf.c56a8cf0d6699bcb88737829c15f5d1f.jpg,Keyboard,Keyboard,0.98074645,Keyboard,0.99999774,Keyboard,0.9999990463256836
+data/cnn_test/test\Keyboard\gaming-computer-keyboard-250x250_jpg.rf.caae7eb7db5c8853d6b69aba8cb02118.jpg,Keyboard,Keyboard,0.99999964,Keyboard,0.9999881,Keyboard,0.9999973773956299
+data/cnn_test/test\Keyboard\images-4-_jpg.rf.fa902f4531a5f00ce61dd3239719b8a9.jpg,Keyboard,Keyboard,0.9999988,Keyboard,0.9999945,Keyboard,0.9998319149017334
+data/cnn_test/test\Keyboard\images-5-_jpg.rf.ad842fadd5e5de91e00898feb96621a6.jpg,Keyboard,Keyboard,0.97818327,Keyboard,0.9999987,Keyboard,0.9999963045120239
+data/cnn_test/test\Keyboard\jporter_211111_4873_0007-0_jpg.rf.5c2619d62fc9c36c51d660d159218904.jpg,Keyboard,Keyboard,0.9999999,Keyboard,0.99976426,Keyboard,0.9999995231628418
+data/cnn_test/test\Keyboard\keyboard-1-_jpg.rf.9a9a13af8f6b4501660bd82a4f0e7fef.jpg,Keyboard,Keyboard,0.38533467,Keyboard,0.9999635,Keyboard,0.9999997615814209
+data/cnn_test/test\Keyboard\keyboard12.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999968,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\keyboard15.jpeg,Keyboard,Water bottle,0.6755818,Keyboard,0.9905138,Keyboard,0.9999639987945557
+data/cnn_test/test\Keyboard\keyboard24.jpeg,Keyboard,Keyboard,0.99999917,Keyboard,1.0,Keyboard,0.9999669790267944
+data/cnn_test/test\Keyboard\keyboard28.jpeg,Keyboard,Keyboard,1.0,Keyboard,0.9999964,Keyboard,0.9999985694885254
+data/cnn_test/test\Keyboard\keyboard29.jpeg,Keyboard,Keyboard,1.0,Keyboard,0.9999989,Keyboard,1.0
+data/cnn_test/test\Keyboard\teclado-g413-carbon-mb-02_jpg.rf.086645745497498e3b1dd8550883c819.jpg,Keyboard,Keyboard,0.9999995,Keyboard,0.99990404,Keyboard,0.9999959468841553
+data/cnn_test/test\Keyboard\teclado-redragon-k551rgb-1-mitra-ingles-negro_jpg.rf.232642b2e4a37d3276a9fc41729271a0.jpg,Keyboard,Keyboard,0.9999994,Keyboard,0.9999914,Keyboard,0.9999998807907104
+data/cnn_test/test\Keyboard\thunderobot-red-spider-k750-104-keys-mechanical-keyboard-1572249504791_jpg.rf.eea8c3e405fec5bf2598f606860a9737.jpg,Keyboard,Keyboard,0.9999981,Keyboard,0.9999995,Keyboard,1.0
+data/cnn_test/test\Keyboard\ufykuenotkt11_jpg.rf.c72308e7506fe7cce906aa8c37218948.jpg,Keyboard,Keyboard,0.89163214,Keyboard,0.99489105,Keyboard,0.9999997615814209
+data/cnn_test/test\Keyboard\wooting-two-he_jpg.rf.e3c0d37d8dc17cd58f8f7b6c2132e908.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999906,Keyboard,0.9999843835830688
+data/cnn_test/test\Keyboard\wooting-two-he_jpg.rf.fab56f4810c8e3643561a71caea043f4.jpg,Keyboard,Keyboard,1.0,Keyboard,0.9999609,Keyboard,1.0
+data/cnn_test/test\Laptop\000000071727_jpg.rf.4d0a9fc14778117a671bbb416853b219.jpg,Laptop,Water bottle,0.49712262,Monitor,0.6841183,Laptop,1.0
+data/cnn_test/test\Laptop\000000075647_jpg.rf.b000352524c99b56ff08cadfb85e6715.jpg,Laptop,Monitor,0.28213358,Laptop,0.9993635,Laptop,0.9999998807907104
+data/cnn_test/test\Laptop\000000163185_jpg.rf.c40c1799cc569a85df49d6fa938f03a9.jpg,Laptop,Coffee Mug,0.44742298,Laptop,0.9211079,Laptop,0.9999986886978149
+data/cnn_test/test\Laptop\000000242286_jpg.rf.25fa5811f45e83c208bc18807a0c4032.jpg,Laptop,Monitor,0.67164826,Monitor,0.64717454,Laptop,0.9999016523361206
+data/cnn_test/test\Laptop\000000494115_jpg.rf.18a8fe6d76d1cd6048224fc38688f669.jpg,Laptop,Monitor,0.45653015,Laptop,0.9656492,Laptop,0.9999761581420898
+data/cnn_test/test\Laptop\00115215563881____1__1200x1200_07_jpg.rf.f631773234e4d11d0d3f368aed7955e6.jpg,Laptop,Laptop,0.87543726,Laptop,0.99996936,Laptop,0.9999357461929321
+data/cnn_test/test\Laptop\11_jpg.rf.5b65218cdde4cdcb629b2f56c21da14c.jpg,Laptop,Laptop,0.9238507,Laptop,0.9999833,Laptop,0.9998288154602051
+data/cnn_test/test\Laptop\1_jpg.rf.704a08d85140b94dc2b95d12d8acdbec.jpg,Laptop,Laptop,0.99996305,Laptop,0.999998,Laptop,1.0
+data/cnn_test/test\Laptop\2070372_2_jpg.rf.2001ddfef89539963890016a184a48e5.jpg,Laptop,Laptop,0.99989426,Laptop,0.9999989,Laptop,1.0
+data/cnn_test/test\Laptop\2_21_53_2_jpg.rf.3cffa995d40fdc705fa3d32d6433f8f5.jpg,Laptop,Laptop,0.9996897,Laptop,0.99995065,Laptop,1.0
+data/cnn_test/test\Laptop\4046901225100-01_ga_pd_sall_ain_v1_jpg.rf.5cc1bfe04344159966a026d64c428774.jpg,Laptop,Laptop,0.99664694,Laptop,0.99997056,Laptop,1.0
+data/cnn_test/test\Laptop\42029085-abra-la-computadora-portatil-aislados-en-fondo-blanco-vista-superior-3d-render-_jpg.rf.5518a4e4a3bd2f72d00ea3aa47e1d159.jpg,Laptop,Laptop,0.99928206,Laptop,0.99960476,Laptop,1.0
+data/cnn_test/test\Laptop\450_1000_jpg.rf.8c3ae6523bef70fca05183fa36758e8a.jpg,Laptop,Laptop,0.9999765,Laptop,0.99999976,Laptop,1.0
+data/cnn_test/test\Laptop\71eBz1zseSL-_AC_SX355__jpg.rf.8ea6becf001c4a697423261c48c2da8a.jpg,Laptop,Laptop,0.99923277,Laptop,0.9999714,Laptop,0.9999997615814209
+data/cnn_test/test\Laptop\71fP2Fp-Z5L-_AC_SX425__jpg.rf.ccce2695d6a9ed6ec3be234dea56383e.jpg,Laptop,Laptop,0.992285,Laptop,0.9997876,Laptop,0.9999939203262329
+data/cnn_test/test\Laptop\90840d45b07e97b6be013e38c239ac89_jpg.rf.8002c48c0457a068d1f5799c1ad00e3d.jpg,Laptop,Laptop,0.9980749,Laptop,0.9999472,Laptop,1.0
+data/cnn_test/test\Laptop\Acer-4820-Core-i3_jpg.rf.c5bd969d533703b43272dc66c3376fc7.jpg,Laptop,Laptop,0.99999976,Laptop,0.9999136,Laptop,1.0
+data/cnn_test/test\Laptop\Acer-4820-Core-i3_jpg.rf.e03e05a1dc18dc7f15e6d8b9d790b36e.jpg,Laptop,Laptop,0.9999994,Laptop,0.9998485,Laptop,1.0
+data/cnn_test/test\Laptop\Acer-Aspire-4750-2_jpg.rf.42172300478dd25e5118f255ca3bea2d.jpg,Laptop,Laptop,0.9835028,Laptop,0.9982363,Laptop,1.0
+data/cnn_test/test\Laptop\Acer-Aspire-ONE-722-C-50-Rojo_jpg.rf.c519db322aa1672264c3454c98a85782.jpg,Laptop,Laptop,0.98135465,Laptop,0.99999034,Laptop,0.9999243021011353
+data/cnn_test/test\Laptop\Aspire-4349_jpg.rf.5b4e367c66af0322f868743320d0bc03.jpg,Laptop,Laptop,0.9999471,Laptop,0.99999964,Laptop,1.0
+data/cnn_test/test\Laptop\AsusGX531GS__3__01_jpg.rf.a3387fc725c957d60221c977e97405cd.jpg,Laptop,Laptop,0.99417603,Laptop,0.99999917,Laptop,1.0
+data/cnn_test/test\Laptop\AsusGX531GS__3__01_jpg.rf.c1f52a612ffcdb7d075515337856ece2.jpg,Laptop,Laptop,0.99380785,Laptop,0.99999833,Laptop,1.0
+data/cnn_test/test\Laptop\CP-ACER-NUSH4AL005-2_jpg.rf.296fdc5605b09df2f528ed370504449e.jpg,Laptop,Laptop,0.99946326,Laptop,0.9962075,Laptop,1.0
+data/cnn_test/test\Laptop\D_NQ_NP_930596-MLV44349970096_122020-O_jpg.rf.cdf42c5ba5f6c819c266545106232a74.jpg,Laptop,Laptop,0.9999995,Laptop,0.99888724,Laptop,1.0
+data/cnn_test/test\Laptop\D_NQ_NP_941829-MLA45745537142_042021-O_jpg.rf.16c1eb44b52f0de71f1bc240ef6d90af.jpg,Laptop,Laptop,0.99959344,Laptop,0.9999999,Laptop,0.9999998807907104
+data/cnn_test/test\Laptop\G15_2_insert_jpg.rf.054b1a6f1dbfc554a8be7447730fb9f2.jpg,Laptop,Laptop,0.9987275,Laptop,0.99999666,Laptop,0.9999933242797852
+data/cnn_test/test\Laptop\HP_Hewlett_Packard_LW279UA_ABA_Mini_210_3050NR_10_1_Netbook_788255_jpg.rf.e81dfe898786aa1d61c23358c7a44770.jpg,Laptop,Laptop,0.9904974,Laptop,0.99996257,Laptop,0.9999990463256836
+data/cnn_test/test\Laptop\HP_Hewlett_Packard_XY940UA_ABA_Mini_210_2160NR_10_1_Netbook_749245_jpg.rf.1d0bd7dd9ee309fe333d7833cd89aa95.jpg,Laptop,Laptop,0.9452813,Laptop,0.99804485,Laptop,0.9997518658638
+data/cnn_test/test\Laptop\IMG_4559_1600_02_jpg.rf.f519222e832ce191f7a785febe018427.jpg,Laptop,Laptop,0.99583423,Laptop,0.99987733,Laptop,1.0
+data/cnn_test/test\Laptop\JE40_HR_blue_07-600x453_jpg.rf.7f73d52276a951455c535b01d8e21ec3.jpg,Laptop,Laptop,0.99886656,Laptop,0.9999895,Laptop,1.0
+data/cnn_test/test\Laptop\Laptop_479.jpg,Laptop,Laptop,0.86344993,Laptop,0.994548,Laptop,0.9164835810661316
+data/cnn_test/test\Laptop\Laptop_483.jpg,Laptop,Water bottle,0.99623907,Monitor,0.66171914,Water bottle,0.6004583835601807
+data/cnn_test/test\Laptop\Laptop_485.jpg,Laptop,Laptop,0.9992918,Laptop,0.99977297,Laptop,1.0
+data/cnn_test/test\Laptop\Laptop_486.jpg,Laptop,Water bottle,0.38951883,Laptop,0.99992836,Notebook,0.9454565644264221
+data/cnn_test/test\Laptop\Laptop_491.jpg,Laptop,Water bottle,0.5892037,Laptop,0.630354,Pen,0.9956780076026917
+data/cnn_test/test\Laptop\Lenovo-Ideapad-720S-13IKB_jpg.rf.6289618e8702243d297c6a937a8b30b8.jpg,Laptop,Laptop,0.999998,Laptop,0.9999957,Laptop,1.0
+data/cnn_test/test\Laptop\Lenovo-Ideapad-720S-13IKB_jpg.rf.df960e2c22db9c66a0cbea239ed09663.jpg,Laptop,Laptop,0.99999547,Laptop,0.99999523,Laptop,1.0
+data/cnn_test/test\Laptop\Original-One-Mix-2S-Pocket-Mini-Notebook-Laptop-Computer-PC-Windows-7-Intel-Core-M3-8100Y_jpg.rf.415df058227e89cc2fe3ff04161e42ef.jpg,Laptop,Laptop,0.966014,Laptop,0.9975848,Laptop,1.0
+data/cnn_test/test\Laptop\acer-aspire-one-10-purple-mini_1_002bcef7b799510a10b9ec66f0c437b0-1-_jpg.rf.4269ab193838f5d86c554a47c658a498.jpg,Laptop,Laptop,0.9999782,Laptop,0.99997723,Laptop,1.0
+data/cnn_test/test\Laptop\aspire_4349-2839-1-_jpg.rf.5fd2def90586b64469e367d9f2b262c4.jpg,Laptop,Laptop,0.99915683,Laptop,0.9997503,Laptop,1.0
+data/cnn_test/test\Laptop\bangho-notebook-max-l5-i5-g52j5jfi50dc150-240gb-8gb-156-wind10h-032025120_jpg.rf.7007caf6e835a4a6465b96376bc5ef71.jpg,Laptop,Laptop,0.9992816,Laptop,0.99990845,Laptop,1.0
+data/cnn_test/test\Laptop\descarga-1-_jpg.rf.145a9db9a76fd480db34b06e64dab22b.jpg,Laptop,Laptop,0.916773,Laptop,0.9999788,Laptop,0.9999994039535522
+data/cnn_test/test\Laptop\descarga_jpg.rf.76922b0647bfed437c3364ff6f54a430.jpg,Laptop,Laptop,0.99768615,Laptop,0.9994276,Laptop,1.0
+data/cnn_test/test\Laptop\electronica-computo-hp-laptop-hp-negra-8gb-ram-windows-10-sku-19-LT-0349-foly-muebles-foto-2_jpg.rf.56bd5d4b243d659c9bc9ee3b680b7720.jpg,Laptop,Laptop,0.99999976,Laptop,0.99996805,Laptop,1.0
+data/cnn_test/test\Laptop\kisspng-laptop-computer-case-computer-keyboard-desktop-com-hand-painted-notebook-5a9bb1daa09d72-6724978515201530506579_jpg.rf.1c633899ef83884fb0b95e16def2b834.jpg,Laptop,Laptop,0.99999666,Laptop,0.99998796,Laptop,1.0
+data/cnn_test/test\Laptop\kisspng-laptop-macbook-pro-macintosh-ipad-white-apple-laptop-5a8ca5889e5f25-6969168315191668566487_jpg.rf.a18547dd625fdd739e719e6b25a8996f.jpg,Laptop,Laptop,0.6613916,Laptop,0.999054,Laptop,0.9999951124191284
+data/cnn_test/test\Laptop\laptop-007_jpg.rf.2df887fa4d4a80e816d93f62bcc0eeae.jpg,Laptop,Monitor,0.81574565,Laptop,0.6466107,Laptop,0.5183979868888855
+data/cnn_test/test\Laptop\laptop-007_jpg.rf.98ca3683432357fce98a379fdfb14ae6.jpg,Laptop,Laptop,0.9999312,Laptop,0.9999356,Laptop,0.9998494386672974
+data/cnn_test/test\Laptop\laptop-013_jpg.rf.057fd58afbfec0b5b9b86f2ccd30a82b.jpg,Laptop,Laptop,0.9993979,Laptop,0.9999926,Laptop,0.9999995231628418
+data/cnn_test/test\Laptop\laptop-014_jpg.rf.2ca189d0ec3646f0ead46060b41b6209.jpg,Laptop,Mouse,0.8883337,Notebook,0.9866181,Laptop,0.9682359099388123
+data/cnn_test/test\Laptop\laptop-014_jpg.rf.c5941aec85826dc1326a42f2295bf47d.jpg,Laptop,Mouse,0.9589112,Notebook,0.9461925,Notebook,0.8935364484786987
+data/cnn_test/test\Laptop\laptop-015_jpg.rf.f010467d496a978401cb76dd70833d56.jpg,Laptop,Coffee Mug,0.50197464,Pen,0.56354445,Coffee Mug,0.7314891815185547
+data/cnn_test/test\Laptop\laptop-016_jpg.rf.9e70a2e58fd49f20150b82232fd5a135.jpg,Laptop,Monitor,0.99894303,Laptop,0.99982363,Laptop,0.7699529528617859
+data/cnn_test/test\Laptop\laptop-017_jpg.rf.1626bceada29694c29e0cb81cfef5d6f.jpg,Laptop,Notebook,0.5875969,Notebook,0.9404583,Keyboard,0.7836371064186096
+data/cnn_test/test\Laptop\laptop-019_jpg.rf.9397a3c22a7e42ec17026cf9c80e1138.jpg,Laptop,Monitor,0.8595244,Laptop,0.83953536,Laptop,0.7058484554290771
+data/cnn_test/test\Laptop\laptop-021_jpg.rf.a65eb7f9ef196cc0393329a5cfb1bfd9.jpg,Laptop,Coffee Mug,0.8925091,Laptop,0.99778444,Laptop,0.9849739074707031
+data/cnn_test/test\Laptop\laptop-028_jpg.rf.a1f9dd57a8931d65b847713649be7556.jpg,Laptop,Pen,0.98431313,Monitor,0.99913836,Monitor,0.9982530474662781
+data/cnn_test/test\Laptop\laptop-031_jpg.rf.d7c18dc31ae366fc9b3638fe919179f0.jpg,Laptop,Monitor,0.8979909,Laptop,0.9990128,Laptop,0.9994521737098694
+data/cnn_test/test\Laptop\laptop-032_jpg.rf.227a8a7c693352c8a7031d8b8a9ead28.jpg,Laptop,Water bottle,0.5209369,Laptop,0.9999987,Laptop,0.9999935626983643
+data/cnn_test/test\Laptop\laptop-038_jpg.rf.acf04831dd5bc1335545b0fa176ef996.jpg,Laptop,Monitor,0.6906322,Monitor,0.9998597,Monitor,0.9946067929267883
+data/cnn_test/test\Laptop\laptop-040_jpg.rf.7e181e005639f06314821222fd8e02d4.jpg,Laptop,Monitor,0.8269702,Monitor,0.83595186,Laptop,0.9999336004257202
+data/cnn_test/test\Laptop\laptop-044_jpg.rf.c00f9d69d85afb371877051140b4c9eb.jpg,Laptop,Coffee Mug,0.9558331,Laptop,0.87548524,Laptop,0.4728449583053589
+data/cnn_test/test\Laptop\laptop-047_jpg.rf.49ee3db41841b4b2d16149dd62dd1c40.jpg,Laptop,Laptop,0.99999833,Laptop,0.9999969,Laptop,1.0
+data/cnn_test/test\Laptop\laptop1.png,Laptop,Laptop,0.99999774,Laptop,0.9820676,Laptop,1.0
+data/cnn_test/test\Laptop\laptop16.jpeg,Laptop,Mouse,0.5487102,Laptop,0.98955846,Laptop,0.9278765320777893
+data/cnn_test/test\Laptop\laptop2.png,Laptop,Laptop,0.8968288,Laptop,0.9998822,Laptop,0.9999969005584717
+data/cnn_test/test\Laptop\laptop22.jpeg,Laptop,Laptop,0.9051073,Laptop,0.99981683,Laptop,0.9998947381973267
+data/cnn_test/test\Laptop\laptop23.jpeg,Laptop,Laptop,0.87591463,Laptop,0.99999595,Laptop,0.9955562949180603
+data/cnn_test/test\Laptop\laptop9.jpeg,Laptop,Laptop,0.998626,Laptop,0.99999964,Laptop,0.9999982118606567
+data/cnn_test/test\Laptop\notebook_acer_aspire_3_intel_core_i5_6300u_4gb_1tb_windows_10_a315_54k_53zp_5695_1_20201204114005_jpg.rf.bcef2095fe93b7f2105732dad9c2abab.jpg,Laptop,Laptop,0.9987841,Laptop,0.98253655,Laptop,1.0
+data/cnn_test/test\Laptop\png-clipart-laptop-hewlett-packard-computer-monitors-graphy-laptop-electronics-netbook_jpg.rf.c33e9109c908c0128dfaf212f29f2a2d.jpg,Laptop,Laptop,0.99991477,Laptop,0.9999862,Laptop,1.0
+data/cnn_test/test\Laptop\png-clipart-macbook-air-macbook-pro-laptop-apple-macbook-electronics-netbook_jpg.rf.80d4bc5b03713f4f749f0035e05b62ee.jpg,Laptop,Laptop,0.7236967,Laptop,0.9999192,Laptop,1.0
+data/cnn_test/test\Laptop\png-transparent-laptop-macintosh-free-s-of-computers-computer-electronic-device-laptop_jpg.rf.c1c87102d21e698668b3261efb7aebcf.jpg,Laptop,Laptop,0.9996705,Laptop,0.9999982,Laptop,1.0
+data/cnn_test/test\Laptop\product-r_jpg.rf.b0e4493ee800f2fe2029f10adad9e08f.jpg,Laptop,Laptop,0.9972139,Laptop,0.99996126,Laptop,0.9997708201408386
+data/cnn_test/test\Monitor\3K9ZZO2XGOCO.jpg,Monitor,Monitor,0.97763544,Monitor,0.9996728,Monitor,1.0
+data/cnn_test/test\Monitor\3MLTR9P4OGB7.jpg,Monitor,Monitor,0.9979767,Pen,0.9411371,Monitor,0.9999110698699951
+data/cnn_test/test\Monitor\3MUBJ3BKOCTM.jpg,Monitor,Monitor,0.9998636,Monitor,1.0,Monitor,1.0
+data/cnn_test/test\Monitor\4062B84X2GA6.jpg,Monitor,Monitor,0.9953223,Monitor,0.64367574,Monitor,0.9999955892562866
+data/cnn_test/test\Monitor\4AIQ0IF34KL6.jpg,Monitor,Monitor,0.99998283,Monitor,0.9999956,Monitor,1.0
+data/cnn_test/test\Monitor\4DG0M3QXNZ12.jpg,Monitor,Monitor,0.8110611,Monitor,0.99993956,Monitor,0.9999998807907104
+data/cnn_test/test\Monitor\4L6UVPHSOVQN.jpg,Monitor,Monitor,0.9999962,Monitor,0.9998808,Monitor,0.9999998807907104
+data/cnn_test/test\Monitor\4S21SIZCYV40.jpg,Monitor,Monitor,0.9614833,Monitor,0.99999654,Monitor,0.9999973773956299
+data/cnn_test/test\Monitor\4SK4X08L5XTB.jpg,Monitor,Monitor,0.9979685,Monitor,0.9999933,Monitor,0.9999978542327881
+data/cnn_test/test\Monitor\50NTSRR3FSLB.jpg,Monitor,Monitor,0.99886405,Monitor,0.92598444,Monitor,0.9999803304672241
+data/cnn_test/test\Monitor\516PFLAU98WZ.jpg,Monitor,Monitor,0.9752535,Monitor,0.95410407,Monitor,0.75821453332901
+data/cnn_test/test\Monitor\5KSWSVQQXC50.jpg,Monitor,Mouse,0.9899643,Monitor,0.99913186,Monitor,1.0
+data/cnn_test/test\Monitor\614STFW8V3FR.jpg,Monitor,Monitor,0.99769455,Monitor,0.9744965,Monitor,0.9991320967674255
+data/cnn_test/test\Monitor\66RJ5SQBNECU.jpg,Monitor,Monitor,0.9996093,Monitor,0.9999939,Monitor,1.0
+data/cnn_test/test\Monitor\6SRTYRBF0AVN.jpg,Monitor,Monitor,0.92652947,Monitor,0.9999995,Monitor,0.9998546838760376
+data/cnn_test/test\Monitor\6VHPO70ACVMI.jpg,Monitor,Monitor,0.9999304,Monitor,0.9999958,Monitor,0.9999915361404419
+data/cnn_test/test\Monitor\8X5EANDX92F8.jpg,Monitor,Monitor,0.995469,Monitor,0.99977666,Monitor,0.9994848966598511
+data/cnn_test/test\Monitor\9IBTM90P09NQ.jpg,Monitor,Monitor,0.6864871,Monitor,0.99566525,Monitor,0.9985111355781555
+data/cnn_test/test\Monitor\A3QW8ZGERE30.jpg,Monitor,Monitor,0.9975116,Monitor,0.9999938,Monitor,1.0
+data/cnn_test/test\Monitor\BD8YOBASYITX.jpg,Monitor,Monitor,0.9999987,Monitor,0.9999558,Monitor,0.9999936819076538
+data/cnn_test/test\Monitor\C20H189ROIX0.jpg,Monitor,Monitor,0.9796037,Monitor,0.9999919,Monitor,0.9998112320899963
+data/cnn_test/test\Monitor\CZITKDRA889L.jpg,Monitor,Monitor,0.9995254,Monitor,0.9993303,Monitor,1.0
+data/cnn_test/test\Monitor\D5ENL9LBASF5.jpg,Monitor,Monitor,0.79641634,Monitor,0.9999989,Monitor,0.9998605251312256
+data/cnn_test/test\Monitor\DCOFIFEKXKOB.jpg,Monitor,Monitor,0.983872,Monitor,0.9985649,Monitor,0.9998922348022461
+data/cnn_test/test\Monitor\DRXBENJ8PBW3.jpg,Monitor,Monitor,0.97780925,Monitor,0.99999416,Monitor,0.9999750852584839
+data/cnn_test/test\Monitor\EVMW6EULLYZG.jpg,Monitor,Monitor,0.9530703,Monitor,0.99999106,Monitor,0.9989067316055298
+data/cnn_test/test\Monitor\EXLCQYCXPCJ6.jpg,Monitor,Monitor,0.9999924,Monitor,0.9999981,Monitor,1.0
+data/cnn_test/test\Monitor\FFN0BJCOH2LZ.jpg,Monitor,Monitor,0.97733206,Monitor,0.9967259,Monitor,0.999110758304596
+data/cnn_test/test\Monitor\FYJMVR9R5MF3.jpg,Monitor,Monitor,0.999979,Monitor,0.99994946,Monitor,0.9998039603233337
+data/cnn_test/test\Monitor\GH91ZWRVDKL9.jpg,Monitor,Monitor,0.9999858,Monitor,0.9999982,Monitor,1.0
+data/cnn_test/test\Monitor\GQ0M1125O7S4.jpg,Monitor,Monitor,0.96558225,Monitor,0.99999976,Monitor,1.0
+data/cnn_test/test\Monitor\HIM0DUK6VD2F.jpg,Monitor,Monitor,0.9939766,Monitor,0.99824846,Monitor,1.0
+data/cnn_test/test\Monitor\HO61JSL4DWTX.jpg,Monitor,Monitor,0.99939024,Monitor,0.999589,Monitor,0.9999997615814209
+data/cnn_test/test\Monitor\HPTMOSO77IEW.jpg,Monitor,Monitor,0.9999716,Monitor,0.99993384,Monitor,0.9999960660934448
+data/cnn_test/test\Monitor\I78RUXILQZE1.jpg,Monitor,Monitor,0.9991518,Monitor,0.9999993,Monitor,1.0
+data/cnn_test/test\Monitor\IBWIUBQGZR3D.jpg,Monitor,Monitor,0.9999515,Monitor,1.0,Monitor,0.9999980926513672
+data/cnn_test/test\Monitor\IFVJPGL96LPX.jpg,Monitor,Monitor,0.9966749,Monitor,0.98794156,Monitor,0.9999196529388428
+data/cnn_test/test\Monitor\JV4O2FOUHPMT.jpg,Monitor,Monitor,0.9999223,Monitor,1.0,Monitor,1.0
+data/cnn_test/test\Monitor\KNODXGM535XI.jpg,Monitor,Monitor,0.860189,Monitor,0.9970734,Monitor,0.9986209869384766
+data/cnn_test/test\Monitor\KZWBJCSPMXYY.jpg,Monitor,Monitor,0.9898991,Monitor,0.8130573,Monitor,0.9999923706054688
+data/cnn_test/test\Monitor\MAKUE6VPOXUB.jpg,Monitor,Monitor,0.9963284,Monitor,0.9999993,Monitor,1.0
+data/cnn_test/test\Monitor\MW07CI3DW1ZF.jpg,Monitor,Monitor,0.99453884,Monitor,0.999966,Monitor,0.9999816417694092
+data/cnn_test/test\Monitor\Monitor_479.jpg,Monitor,Monitor,0.883246,Monitor,0.99999654,Monitor,0.9999878406524658
+data/cnn_test/test\Monitor\Monitor_481.jpg,Monitor,Monitor,0.99958986,Monitor,0.99579793,Monitor,0.7296308279037476
+data/cnn_test/test\Monitor\Monitor_489.jpg,Monitor,Monitor,0.88218814,Monitor,0.9997285,Monitor,0.999010443687439
+data/cnn_test/test\Monitor\Monitor_494.jpg,Monitor,Monitor,0.9874784,Monitor,0.9980946,Monitor,0.9953369498252869
+data/cnn_test/test\Monitor\N4SHRUG65IF3.jpg,Monitor,Monitor,0.98841316,Monitor,0.99999976,Monitor,0.9999988079071045
+data/cnn_test/test\Monitor\NGC5QJBVUA2C.jpg,Monitor,Monitor,0.9837858,Monitor,0.9998523,Monitor,1.0
+data/cnn_test/test\Monitor\NZ8S439SW5WU.jpg,Monitor,Monitor,0.9905302,Monitor,0.99916685,Monitor,0.999920129776001
+data/cnn_test/test\Monitor\P4CYCRCIKDAW.jpg,Monitor,Monitor,1.0,Monitor,0.9625326,Monitor,0.9999793767929077
+data/cnn_test/test\Monitor\PJOXZ2EM8LRH.jpg,Monitor,Monitor,0.9999999,Monitor,1.0,Monitor,0.9998648166656494
+data/cnn_test/test\Monitor\Q1GRG9BE2IYZ.jpg,Monitor,Monitor,0.9998933,Monitor,0.9999982,Monitor,1.0
+data/cnn_test/test\Monitor\Q4FIRJM0MAT8.jpg,Monitor,Monitor,0.79442984,Monitor,0.9999987,Monitor,1.0
+data/cnn_test/test\Monitor\QDZK38G24M9E.jpg,Monitor,Monitor,0.9994167,Monitor,0.99979883,Monitor,0.9990329742431641
+data/cnn_test/test\Monitor\QHJ8D9UHFAA0.jpg,Monitor,Monitor,0.7010276,Monitor,0.9993685,Monitor,0.999472439289093
+data/cnn_test/test\Monitor\RD6V49QAIEGN.jpg,Monitor,Monitor,0.9947695,Monitor,0.99999297,Monitor,0.9999475479125977
+data/cnn_test/test\Monitor\SL0WYQTAN5NL.jpg,Monitor,Monitor,1.0,Monitor,0.9999931,Monitor,1.0
+data/cnn_test/test\Monitor\TADEUGYNHEQS.jpg,Monitor,Monitor,0.9980996,Monitor,0.9997224,Monitor,0.9906846284866333
+data/cnn_test/test\Monitor\THNXF7PXTBWG.jpg,Monitor,Monitor,0.9989668,Monitor,0.99999523,Monitor,0.9999761581420898
+data/cnn_test/test\Monitor\TPHZT5HYNU1C.jpg,Monitor,Monitor,0.9534858,Monitor,0.99700695,Monitor,0.9999997615814209
+data/cnn_test/test\Monitor\UZVH94PX4KH8.jpg,Monitor,Monitor,0.99946016,Monitor,0.9999999,Monitor,0.9995759129524231
+data/cnn_test/test\Monitor\VIFV21X4OBIX.jpg,Monitor,Monitor,0.9997373,Monitor,0.99999404,Monitor,1.0
+data/cnn_test/test\Monitor\VOLQ8YKCN7PF.jpg,Monitor,Monitor,0.99369687,Monitor,0.9999951,Monitor,1.0
+data/cnn_test/test\Monitor\VPR4IVUXK391.jpg,Monitor,Monitor,0.9999089,Monitor,0.9999964,Monitor,0.9999912977218628
+data/cnn_test/test\Monitor\WGNJNCGAYW8S.jpg,Monitor,Monitor,0.99987066,Monitor,0.99998605,Monitor,1.0
+data/cnn_test/test\Monitor\WQ41NF6PD5UJ.jpg,Monitor,Monitor,0.9872171,Monitor,0.9999982,Monitor,0.9999996423721313
+data/cnn_test/test\Monitor\X8J4PDWNRY85.jpg,Monitor,Monitor,0.95887154,Monitor,0.9981989,Monitor,0.999823272228241
+data/cnn_test/test\Monitor\XPO6Q3Q9CNUH.jpg,Monitor,Monitor,0.99988306,Monitor,0.9999589,Monitor,1.0
+data/cnn_test/test\Monitor\XXAQB9K8F5M1.jpg,Monitor,Monitor,0.7868913,Monitor,0.9997836,Monitor,0.9999889135360718
+data/cnn_test/test\Monitor\ZXECOBIO7HUN.jpg,Monitor,Monitor,0.99999845,Monitor,1.0,Monitor,1.0
+data/cnn_test/test\Monitor\monitor10.jpeg,Monitor,Monitor,0.7813921,Monitor,0.99774593,Monitor,0.9918684959411621
+data/cnn_test/test\Monitor\monitor12.jpeg,Monitor,Monitor,0.99440444,Monitor,0.99932957,Monitor,0.9999998807907104
+data/cnn_test/test\Monitor\monitor14.png,Monitor,Mouse,0.33007577,Monitor,0.986244,Monitor,0.9769813418388367
+data/cnn_test/test\Monitor\monitor28.jpeg,Monitor,Monitor,0.9700978,Monitor,0.9999907,Monitor,1.0
+data/cnn_test/test\Monitor\monitor6.jpeg,Monitor,Monitor,0.9989893,Monitor,0.999637,Monitor,1.0
+data/cnn_test/test\Mouse\-CH-9301111-NA-Gallery-Harpoon-RGB-PRO-01_jpg.rf.3865a41645ce6f378ef0b194341fcb20.jpg,Mouse,Mouse,0.37534994,Mouse,0.9999974,Mouse,0.9999995231628418
+data/cnn_test/test\Mouse\02knCivVXSmCPL09BsuOHA9-8_jpg.rf.ae8992415454a71002a2ed949317c15a.jpg,Mouse,Keyboard,0.29817903,Mouse,0.9999608,Mouse,0.9999758005142212
+data/cnn_test/test\Mouse\08b6575d-0062-43e1-99b1-51ea44a2bdb7-_CR0-0-300-300_PT0_SX300___jpg.rf.7939678efd3488f33e52db424ac6f143.jpg,Mouse,Mouse,0.9993716,Mouse,0.9999949,Mouse,1.0
+data/cnn_test/test\Mouse\12_jpg.rf.00346caa9d90d78656bf16e82b8fca79.jpg,Mouse,Mouse,0.98914194,Mouse,0.99999976,Mouse,1.0
+data/cnn_test/test\Mouse\1476390401_m720b_jpg.rf.c71aad84dce9ac0b883b5590289179e8.jpg,Mouse,Mouse,0.8053801,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\15848760_1_jpg.rf.33bb929bb2e439a3ffa249c540d4a04a.jpg,Mouse,Mouse,0.9767967,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\195914-Mouse-Gaming-Inalambrico-Logitech-Pro-X-Superlight-Negro-5_jpg.rf.232cb3300d295fc4ddea65517326ddd6.jpg,Mouse,Mouse,0.97066903,Mouse,0.9999976,Mouse,0.9999961853027344
+data/cnn_test/test\Mouse\25188-large_default_jpg.rf.fee4ee2d38fe088131bbc0ace2d625b5.jpg,Mouse,Laptop,0.49358934,Mouse,0.99992466,Mouse,0.9999758005142212
+data/cnn_test/test\Mouse\3030000094840m_jpg.rf.9d146965b7414e4358055e44132d7421.jpg,Mouse,Mouse,0.99343985,Mouse,0.9999999,Mouse,0.9999138116836548
+data/cnn_test/test\Mouse\450_1000_jpg.rf.9e0887a5243b031f9a9708e06aad0f63.jpg,Mouse,Mouse,0.9873511,Mouse,0.9999994,Mouse,1.0
+data/cnn_test/test\Mouse\48845_jpg.rf.40e9d3ff14db0baabb4b2031ba72d564.jpg,Mouse,Mouse,0.99385816,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\6-_mixmedia_1_0_jpg.rf.9f2f3897133afe9e6c38c07c7087ba56.jpg,Mouse,Mouse,0.99448496,Mouse,0.9999994,Mouse,0.9999998807907104
+data/cnn_test/test\Mouse\61oX4lFS8EL-_AC_SX425__jpg.rf.2a3eb77c8c5eb2e9b18787d873b60aa0.jpg,Mouse,Mouse,0.99863297,Mouse,1.0,Mouse,0.9999998807907104
+data/cnn_test/test\Mouse\9393684-large_default_jpg.rf.f70f20319096125286106f9acf55ab0e.jpg,Mouse,Mouse,0.97462094,Mouse,0.9999964,Mouse,0.9999939203262329
+data/cnn_test/test\Mouse\9408d5ef1746717c1f7dd1324f21fc2b-product_jpg.rf.78d8bb630c07857127b0141f2838dc75.jpg,Mouse,Mouse,0.916436,Mouse,0.9999989,Mouse,0.9999918937683105
+data/cnn_test/test\Mouse\Accesorios-Mouse-Ratones-Perfect-Choice-PC-043782-59767-4d024efdab0c2_jpg.rf.e150c271210d0c37e1fa05070d641246.jpg,Mouse,Mouse,0.99928814,Mouse,0.9999914,Mouse,0.9999998807907104
+data/cnn_test/test\Mouse\CP-LOGITECH-910-004284-3_jpg.rf.b142402a2f67a1054cc7b3dae806d48e.jpg,Mouse,Mouse,0.98931307,Mouse,0.99999726,Mouse,0.9998360872268677
+data/cnn_test/test\Mouse\D_NQ_NP_707606-MLV43984887439_112020-O_jpg.rf.cc4eb03e01209161cfd7f2d2de847b48.jpg,Mouse,Mouse,0.9908406,Mouse,0.99999297,Mouse,0.999825656414032
+data/cnn_test/test\Mouse\D_NQ_NP_782736-MLA32146214199_092019-V_jpg.rf.0cb1330f62f84d7aea8d805a5dbce285.jpg,Mouse,Mouse,0.98024344,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\D_NQ_NP_800278-MLV45536616210_042021-W_jpg.rf.a48138e96d09b6ad9be4f6ac702bdb40.jpg,Mouse,Mouse,0.9994019,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\D_NQ_NP_840111-MLV43984909067_112020-O_jpg.rf.c2d270fd34a6107c65fd68d4c9d593de.jpg,Mouse,Mouse,0.9865801,Mouse,1.0,Mouse,0.9999997615814209
+data/cnn_test/test\Mouse\D_NQ_NP_867156-MLV46692625901_072021-O_jpg.rf.bc5fb68043b57ac0b44cd83e03c67fd3.jpg,Mouse,Mouse,0.99862754,Mouse,0.9999995,Mouse,1.0
+data/cnn_test/test\Mouse\D_NQ_NP_894519-CBT46804413130_072021-O_jpg.rf.4193331190b806a3f87f524edb5cab5f.jpg,Mouse,Mouse,0.9328415,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\HV-MS626-GT-3-1_jpg.rf.5dbd82c02f7e651313348ae6ca9b31a5.jpg,Mouse,Mouse,0.9914312,Mouse,0.9999999,Mouse,1.0
+data/cnn_test/test\Mouse\KLIP-KMO-120BK-USB-BLACK_jpg.rf.160aa65186d15add5938770679dfd3cd.jpg,Mouse,Mouse,0.997543,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\KMO-104-gr_jpg.rf.23e67769fb28c3a62c1012c3841546ae.jpg,Mouse,Mouse,0.9986557,Mouse,0.9999993,Mouse,0.999976396560669
+data/cnn_test/test\Mouse\KMW-340BK-01_jpg.rf.f5caa8650990d9a8d56981bcc6483ca6.jpg,Mouse,Mouse,0.9996276,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\LD0005882696_1_jpg.rf.2cdc6eed6e02b4a4ca310a895d311e77.jpg,Mouse,Mouse,0.6665107,Mouse,0.9999999,Mouse,1.0
+data/cnn_test/test\Mouse\Logitech-G305-LIGHTSPEED-Mouse_jpg.rf.a9441e609ab086a20070a9c6633b5ff3.jpg,Mouse,Mouse,0.9996306,Mouse,0.9999999,Mouse,1.0
+data/cnn_test/test\Mouse\MOU6_jpg.rf.d0a44b038770ef12cb3669616bdd4973.jpg,Mouse,Mouse,0.70227325,Mouse,1.0,Mouse,0.9999998807907104
+data/cnn_test/test\Mouse\Microsoft-Mobile-1850_jpg.rf.807ade55152e13e8d18c19767388f316.jpg,Mouse,Mouse,0.98741,Mouse,0.9999999,Mouse,0.9999878406524658
+data/cnn_test/test\Mouse\Mouse-JALTECH-Pc-Cable-Scroll-708_jpg.rf.48114b88883c2cdcab74c862a3ba6c2a.jpg,Mouse,Mouse,0.99077153,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\Mouse_445.jpg,Mouse,Mouse,0.98736376,Mouse,0.9999999,Mouse,1.0
+data/cnn_test/test\Mouse\Mouse_453.jpg,Mouse,Mouse,0.72383976,Mouse,0.9999894,Mouse,0.9999909400939941
+data/cnn_test/test\Mouse\Mouse_454.jpg,Mouse,Mouse,0.94373494,Mouse,0.9999982,Mouse,0.9999966621398926
+data/cnn_test/test\Mouse\Mouse_460.jpg,Mouse,Water bottle,0.7226428,Mouse,0.9896359,Coffee Mug,0.5627115964889526
+data/cnn_test/test\Mouse\Mouse_465.jpg,Mouse,Mouse,0.84185636,Mouse,0.99999523,Mouse,0.9998164772987366
+data/cnn_test/test\Mouse\Mouse_473.jpg,Mouse,Mouse,0.68902487,Mouse,0.9999845,Mouse,0.9995365142822266
+data/cnn_test/test\Mouse\Mouse_480.jpg,Mouse,Mouse,0.96578413,Mouse,0.9996245,Mouse,0.9999161958694458
+data/cnn_test/test\Mouse\Mouse_481.jpg,Mouse,Mouse,0.9923274,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\Mouse_484.jpg,Mouse,Mouse,0.97920305,Mouse,0.9999976,Mouse,0.9999017715454102
+data/cnn_test/test\Mouse\Mouse_494.jpg,Mouse,Mouse,0.8737924,Mouse,0.999997,Mouse,0.9996391534805298
+data/cnn_test/test\Mouse\Mouse_Logitech_M170_Gry_GrisFrente_jpg.rf.145b4860dea377164ac3a72e2fe97723.jpg,Mouse,Mouse,0.90206903,Mouse,0.99999094,Mouse,1.0
+data/cnn_test/test\Mouse\RzrNagaEpicChroma_03_jpg.rf.4dbcbf0331441f4da0c8e7d0ced46037.jpg,Mouse,Mouse,0.9968257,Mouse,0.99999964,Mouse,0.9999651908874512
+data/cnn_test/test\Mouse\RzrNagaEpicChroma_03_jpg.rf.9b1bd49d59284f69838f128cfcc523d0.jpg,Mouse,Mouse,0.999405,Mouse,0.99999917,Mouse,0.9999985694885254
+data/cnn_test/test\Mouse\Thor-X9_jpg.rf.05b10daaeaefb01d8e845cea1714b2e3.jpg,Mouse,Mouse,0.9967781,Mouse,0.99999917,Mouse,1.0
+data/cnn_test/test\Mouse\eng_pl_Havit-GAMENOTE-MS1021W-wireless-gaming-mouse-RGB-800-7000-DPI-USB-2-4-GHz-19460_4_jpg.rf.f431d1b6244fb3752e1a6a1ae5a4367d.jpg,Mouse,Mouse,0.9788643,Mouse,0.9998623,Mouse,0.9986030459403992
+data/cnn_test/test\Mouse\g102-g203-2_jpg.rf.a553eefe13ade084abd531dfe3614cc9.jpg,Mouse,Mouse,0.9766266,Mouse,0.9972709,Mouse,0.9996241331100464
+data/cnn_test/test\Mouse\g305-1-P_jpg.rf.645ce8756e528f3842139e751e73ab98.jpg,Mouse,Mouse,0.9876588,Mouse,1.0,Mouse,0.9999984502792358
+data/cnn_test/test\Mouse\havit-hv-ms-1021w-my4_jpg.rf.97bb9d6ed2b2bae95c5ca4f417a99275.jpg,Mouse,Mouse,0.9145126,Mouse,0.99999845,Mouse,0.9972264170646667
+data/cnn_test/test\Mouse\hx-hero-mice-pulsefire-raid-lg_jpg.rf.75a1d93884f24536963327b2406dce0c.jpg,Mouse,Mouse,0.6891725,Mouse,0.99999833,Mouse,0.9999997615814209
+data/cnn_test/test\Mouse\image_1024_jpg.rf.1171a1cfecea86dbedf575bae4ceae7c.jpg,Mouse,Mouse,0.99853945,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\images-6-_jpg.rf.3e003d075458a6a44081349602c02144.jpg,Mouse,Mouse,0.9773169,Mouse,0.99999976,Mouse,0.9998757839202881
+data/cnn_test/test\Mouse\kisspng-computer-mouse-logitech-g900-chaos-spectrum-periph-logitech-g25-5b20d98e400966-0687642915288795022623_jpg.rf.e5ff86e5e36c278b1da105ed6526a46f.jpg,Mouse,Mouse,0.92929447,Mouse,0.9999962,Mouse,0.999997615814209
+data/cnn_test/test\Mouse\logitech-g-pro-x-superlight-wireless-mouse-white-1-1000x1000-1-_jpg.rf.4cdbc780cf0352825695266c5d469c2d.jpg,Mouse,Mouse,0.921833,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\logitech_g_305_mouse_lila_1_jpg.rf.47e0af88e00553dbee414a624912bd76.jpg,Mouse,Notebook,0.5560406,Mouse,0.99999774,Mouse,1.0
+data/cnn_test/test\Mouse\m185-gallery-1-grey-emea_webp.rf.2bbf9e75fd5c065723d456da1d7f6e44.jpg,Mouse,Mouse,0.9880074,Mouse,0.99930394,Mouse,0.9998911619186401
+data/cnn_test/test\Mouse\moues-inalmabrico-gris-havit_jpg.rf.8368c532c715bf9b99f5fa544a20eb66.jpg,Mouse,Mouse,0.9523717,Mouse,0.9999981,Mouse,1.0
+data/cnn_test/test\Mouse\mouse11.jpeg,Mouse,Mouse,0.9995908,Mouse,0.9999989,Mouse,1.0
+data/cnn_test/test\Mouse\mouse15.jpeg,Mouse,Mouse,0.98193836,Mouse,0.9999914,Mouse,0.9999831914901733
+data/cnn_test/test\Mouse\mouse18.jpeg,Mouse,Mouse,0.9598611,Mouse,0.99981123,Mouse,1.0
+data/cnn_test/test\Mouse\mouse2.png,Mouse,Mouse,0.9989496,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\mouse21.jpeg,Mouse,Mouse,0.9735922,Mouse,0.9999974,Mouse,1.0
+data/cnn_test/test\Mouse\mouse23.jpeg,Mouse,Mouse,0.78279305,Mouse,0.9999994,Mouse,1.0
+data/cnn_test/test\Mouse\mouse25.jpeg,Mouse,Mouse,0.9846918,Mouse,0.9999988,Mouse,1.0
+data/cnn_test/test\Mouse\mouse6.jpeg,Mouse,Mouse,0.9932601,Mouse,0.99999976,Mouse,1.0
+data/cnn_test/test\Mouse\mouse_mano_jpg.rf.b063f35fdc7d826e62144f6efa0b4c59.jpg,Mouse,Mouse,0.6400469,Mouse,0.9999701,Mouse,0.9999990463256836
+data/cnn_test/test\Mouse\mouseagiler1_1024x1024_jpg.rf.853d9ea2642d88794a503603d411f130.jpg,Mouse,Mouse,0.9700171,Mouse,0.99999714,Mouse,0.9999845027923584
+data/cnn_test/test\Mouse\mouseejemplo_jpg.rf.c185f408acaa10d2230b7f3f49556cea.jpg,Mouse,Mouse,0.9976914,Mouse,1.0,Mouse,1.0
+data/cnn_test/test\Mouse\plasma-hero-carbon-gallery-3_jpg.rf.57d88e45c828b79e1d20b224e70c1f0d.jpg,Mouse,Mouse,0.9971636,Mouse,0.9999993,Mouse,0.9999992847442627
+data/cnn_test/test\Mouse\raton-inalambrico-en-caja-transparente-para-regalos-empresa_jpg.rf.a4ea2028df06cfe28fc815c48a73782f.jpg,Mouse,Mouse,0.9972831,Mouse,0.99999785,Mouse,0.9999979734420776
+data/cnn_test/test\Mouse\raton-nm10-nitropc_jpg.rf.335cb9e08f1bfa1a11a52e83ef3c10f4.jpg,Mouse,Mouse,0.9864654,Mouse,0.9999963,Mouse,0.999991774559021
+data/cnn_test/test\Mouse\raton-nm10-nitropc_jpg.rf.a342e571957e181e80a863d87b8d4276.jpg,Mouse,Mouse,0.9861048,Mouse,0.99999654,Mouse,0.9999830722808838
+data/cnn_test/test\Mouse\razer-cobra-pro-500x500_webp.rf.8df0e2c6652153ce61e42fa83bc8ea5b.jpg,Mouse,Mouse,0.9577235,Mouse,0.9535348,Mouse,0.9973727464675903
+data/cnn_test/test\Mouse\w360_jpg.rf.ba0dc4561643e628abe24fe2bde3a860.jpg,Mouse,Mouse,0.96424437,Mouse,0.9999927,Mouse,1.0
+data/cnn_test/test\Notebook\3JWC461K6E3D_jpg.rf.038ae4a7899df8d8109d86fe771882c6.jpg,Notebook,Notebook,0.9988368,Notebook,0.99908435,Notebook,0.9999997615814209
+data/cnn_test/test\Notebook\8EHR3R00Y778_jpg.rf.865f4423271a7ddb8ee4d22b75e3c8e9.jpg,Notebook,Notebook,0.99716836,Notebook,0.99984133,Notebook,0.9999626874923706
+data/cnn_test/test\Notebook\90MWX0Y1MALS_jpg.rf.48d6f97b361252a591d2fb7129d0c243.jpg,Notebook,Notebook,0.99991703,Notebook,0.99993134,Notebook,0.9996764659881592
+data/cnn_test/test\Notebook\9XC7FAEE91UE_jpg.rf.29b658af01cd35bc5d6c23f817992402.jpg,Notebook,Notebook,0.9905352,Notebook,0.9944127,Notebook,0.9999052286148071
+data/cnn_test/test\Notebook\C04G2LSNJ18F_jpg.rf.4b83eadaf92d1176b522f8cb9667194a.jpg,Notebook,Notebook,0.9292713,Notebook,0.99997985,Notebook,0.9991528987884521
+data/cnn_test/test\Notebook\CTEKQDUUO9EE_jpg.rf.41761cbcd7e74cd866c0666f054ab93e.jpg,Notebook,Notebook,0.9074682,Notebook,0.9986155,Notebook,1.0
+data/cnn_test/test\Notebook\DPNSB1KOS8RE_jpg.rf.f02e95b053fdeab679aa18c2dd47b2be.jpg,Notebook,Notebook,0.9618707,Notebook,0.9999496,Notebook,0.9998001456260681
+data/cnn_test/test\Notebook\E0ZVQJSD6HPC_jpg.rf.1f3b0450feeecae0cd89d0dc3f014aa4.jpg,Notebook,Notebook,0.99994504,Notebook,0.9999957,Notebook,0.9998533725738525
+data/cnn_test/test\Notebook\F5ASG1063Q0Y_jpg.rf.2ac57f7211a9237b863a91a9e92af971.jpg,Notebook,Notebook,0.9088623,Notebook,0.9999757,Notebook,0.9999998807907104
+data/cnn_test/test\Notebook\HL1HS4DWXEKY.jpg,Notebook,Notebook,0.9999622,Notebook,0.99970883,Notebook,0.9999969005584717
+data/cnn_test/test\Notebook\IPL1WQGYD48Q.jpg,Notebook,Notebook,0.97329664,Notebook,0.9998808,Notebook,1.0
+data/cnn_test/test\Notebook\IU94EABU4Z1B_jpg.rf.2657b2562542fd91a115a7e4be94fcbb.jpg,Notebook,Notebook,0.9998155,Notebook,0.9999844,Notebook,1.0
+data/cnn_test/test\Notebook\J0UHLA72K4FB_jpg.rf.2ef1da1ac1c790d1ad75c1323b2ec349.jpg,Notebook,Notebook,0.8322316,Notebook,0.9992549,Notebook,0.9999942779541016
+data/cnn_test/test\Notebook\KELV8SIHP0RN.jpg,Notebook,Notebook,0.9999342,Notebook,0.999966,Notebook,0.999991774559021
+data/cnn_test/test\Notebook\KUJDUNFERRVB_jpg.rf.f868fe58b070dc367832ea5500c27ac8.jpg,Notebook,Notebook,0.999775,Notebook,0.9998547,Notebook,1.0
+data/cnn_test/test\Notebook\LTXTRVPHRDT6_jpg.rf.1dd433ef67225a2b4ef8e31e8624df34.jpg,Notebook,Notebook,0.9902623,Notebook,0.9999157,Notebook,0.9999983310699463
+data/cnn_test/test\Notebook\MS083M33AT83.jpg,Notebook,Notebook,0.9134717,Notebook,0.99693656,Notebook,0.9999418258666992
+data/cnn_test/test\Notebook\NJTMGW6Y7DEC_jpg.rf.3fe176b4a3ba6850ff7e95ba1c9650c0.jpg,Notebook,Notebook,0.82037157,Notebook,0.99994123,Notebook,0.999991774559021
+data/cnn_test/test\Notebook\Notebook_355.jpg,Notebook,Notebook,0.77336836,Notebook,0.9999962,Notebook,0.9999618530273438
+data/cnn_test/test\Notebook\Notebook_361.jpg,Notebook,Notebook,0.84250313,Notebook,0.9995333,Notebook,0.9999853372573853
+data/cnn_test/test\Notebook\Notebook_370.jpg,Notebook,Notebook,0.9963372,Notebook,0.9996661,Notebook,0.9144819378852844
+data/cnn_test/test\Notebook\Notebook_374.jpg,Notebook,Notebook,0.86401254,Notebook,0.9998349,Notebook,0.9999406337738037
+data/cnn_test/test\Notebook\Notebook_377.jpg,Notebook,Notebook,0.96329576,Notebook,0.9998987,Notebook,0.9999561309814453
+data/cnn_test/test\Notebook\Notebook_383.jpg,Notebook,Notebook,0.77023673,Notebook,0.99450606,Notebook,1.0
+data/cnn_test/test\Notebook\Notebook_384.jpg,Notebook,Monitor,0.72305465,Notebook,0.9987973,Notebook,0.9998749494552612
+data/cnn_test/test\Notebook\Notebook_390.jpg,Notebook,Coffee Mug,0.31878063,Notebook,0.95377755,Notebook,0.9001184701919556
+data/cnn_test/test\Notebook\Notebook_391.jpg,Notebook,Notebook,0.9981975,Notebook,0.9999851,Notebook,0.999995231628418
+data/cnn_test/test\Notebook\Notebook_392.jpg,Notebook,Notebook,0.96165115,Notebook,0.9999759,Notebook,0.9997796416282654
+data/cnn_test/test\Notebook\Notebook_398.jpg,Notebook,Notebook,0.96639735,Notebook,0.99999857,Notebook,0.9999997615814209
+data/cnn_test/test\Notebook\Notebook_417.jpg,Notebook,Notebook,0.92465335,Notebook,0.9997466,Notebook,0.9999414682388306
+data/cnn_test/test\Notebook\Notebook_418.jpg,Notebook,Notebook,0.82130337,Notebook,0.99992645,Notebook,0.9999895095825195
+data/cnn_test/test\Notebook\Notebook_434.jpg,Notebook,Notebook,0.69907117,Notebook,0.99987483,Notebook,1.0
+data/cnn_test/test\Notebook\Notebook_444.jpg,Notebook,Notebook,0.84298664,Notebook,0.99938977,Notebook,0.9975526928901672
+data/cnn_test/test\Notebook\Notebook_451.jpg,Notebook,Notebook,0.9499845,Notebook,0.99971837,Notebook,0.9999843835830688
+data/cnn_test/test\Notebook\Notebook_453.jpg,Notebook,Notebook,0.99988115,Notebook,0.99911565,Notebook,0.9965041875839233
+data/cnn_test/test\Notebook\Notebook_458.jpg,Notebook,Mouse,0.8759405,Notebook,0.9981001,Pen,0.7949318289756775
+data/cnn_test/test\Notebook\Notebook_459.jpg,Notebook,Notebook,0.9875323,Notebook,0.9999391,Notebook,1.0
+data/cnn_test/test\Notebook\Notebook_465.jpg,Notebook,Notebook,0.9997863,Notebook,0.99996567,Notebook,1.0
+data/cnn_test/test\Notebook\Notebook_466.jpg,Notebook,Notebook,0.9017655,Notebook,0.9996289,Notebook,0.9999951124191284
+data/cnn_test/test\Notebook\Notebook_474.jpg,Notebook,Notebook,0.9635554,Notebook,0.99767596,Notebook,0.9997995495796204
+data/cnn_test/test\Notebook\Notebook_477.jpg,Notebook,Notebook,0.8392594,Notebook,0.99972886,Notebook,0.7743476033210754
+data/cnn_test/test\Notebook\Notebook_481.jpg,Notebook,Notebook,0.8942116,Notebook,0.99975127,Notebook,1.0
+data/cnn_test/test\Notebook\Notebook_499.jpg,Notebook,Notebook,0.96829873,Notebook,0.99997985,Notebook,0.9999984502792358
+data/cnn_test/test\Notebook\Notebook_500.jpg,Notebook,Coffee Mug,0.5632545,Notebook,0.9999312,Notebook,0.9999992847442627
+data/cnn_test/test\Notebook\O4K2IZY36XPF.jpg,Notebook,Notebook,0.9998921,Notebook,0.99999,Notebook,0.9999198913574219
+data/cnn_test/test\Notebook\OH9EPQ8M52YK_jpg.rf.24a459fa0d409b7ff0ab322d8727eab5.jpg,Notebook,Notebook,0.9110041,Notebook,0.9999907,Notebook,1.0
+data/cnn_test/test\Notebook\Q15DWAHQIAJZ.jpg,Notebook,Notebook,0.9994092,Notebook,0.9995142,Notebook,0.9999951124191284
+data/cnn_test/test\Notebook\R8UP0Y0CHLA0.jpg,Notebook,Notebook,0.87956387,Notebook,0.995389,Notebook,0.9998445510864258
+data/cnn_test/test\Notebook\TCZ54FJMLIGA_jpg.rf.1adbb0f1c87a3b39889d7cbec692f47c.jpg,Notebook,Notebook,0.5592545,Notebook,0.99887544,Notebook,0.999302864074707
+data/cnn_test/test\Notebook\TCZ54FJMLIGA_jpg.rf.694ff305da7f62ad84f93d61a04e8017.jpg,Notebook,Notebook,0.8748206,Notebook,0.998698,Notebook,0.9999996423721313
+data/cnn_test/test\Notebook\TE0ZQM294OLQ.jpg,Notebook,Notebook,0.9988323,Notebook,0.99972576,Notebook,1.0
+data/cnn_test/test\Notebook\TGLBKITY3PEN.jpg,Notebook,Notebook,0.99998057,Notebook,0.99996495,Notebook,1.0
+data/cnn_test/test\Notebook\UYGDUAB4F7GY.jpg,Notebook,Notebook,0.89280295,Notebook,0.99800533,Notebook,0.9999983310699463
+data/cnn_test/test\Notebook\UYGDUAB4F7GY_jpg.rf.1ff9a36138af3417aa25d0cd91a04060.jpg,Notebook,Notebook,0.89133245,Notebook,0.9986829,Notebook,0.9999991655349731
+data/cnn_test/test\Notebook\VN1J0DYQ6MRD.jpg,Notebook,Notebook,0.9204583,Notebook,0.9997209,Notebook,0.9999983310699463
+data/cnn_test/test\Notebook\VQ0KQF73BMG0.jpg,Notebook,Notebook,0.984597,Notebook,0.9987909,Notebook,0.9999997615814209
+data/cnn_test/test\Notebook\W08LCFPJ7FES_jpg.rf.3eb5ddd343beecad09aad9f2e3e8f4e6.jpg,Notebook,Notebook,0.98086977,Notebook,0.9999943,Notebook,0.9999992847442627
+data/cnn_test/test\Notebook\X2BN86EWJTGT.jpg,Notebook,Monitor,0.54746735,Notebook,0.99777067,Notebook,0.9999927282333374
+data/cnn_test/test\Notebook\YS1GT7605ZA3_jpg.rf.4c7d6305460095a4b50db61a91e7cd66.jpg,Notebook,Notebook,0.49472678,Notebook,0.9994677,Notebook,1.0
+data/cnn_test/test\Notebook\YWII7ZW05I33_jpg.rf.ff7f26a2a589af11ea919ba821c60600.jpg,Notebook,Notebook,0.5844606,Notebook,0.9998276,Notebook,0.9803081750869751
+data/cnn_test/test\Notebook\notebook12_jpeg.rf.0534fe0e89e986dff5c74f1286f660ff.jpg,Notebook,Notebook,0.99901426,Notebook,0.9995272,Notebook,1.0
+data/cnn_test/test\Notebook\notebook13_jpeg.rf.912ae65e4e7207c2d0b3775679ef9c25.jpg,Notebook,Notebook,0.99998176,Notebook,0.9998822,Notebook,1.0
+data/cnn_test/test\Notebook\notebook14_jpeg.rf.3196d27763e438ab0074b8ef0306487c.jpg,Notebook,Notebook,0.7565089,Notebook,0.99999404,Notebook,0.9995027780532837
+data/cnn_test/test\Notebook\notebook19.jpeg,Notebook,Notebook,0.7223288,Notebook,0.9993222,Notebook,0.9985964894294739
+data/cnn_test/test\Notebook\notebook19_jpeg.rf.9200bb519068a62e9aec93be634c3f18.jpg,Notebook,Notebook,0.46594617,Notebook,0.9994004,Notebook,0.9996711015701294
+data/cnn_test/test\Notebook\notebook21_jpeg.rf.0bf579f56c88f3bfbd5e47469fdece76.jpg,Notebook,Notebook,0.92362916,Notebook,0.99978,Notebook,1.0
+data/cnn_test/test\Notebook\notebook24.jpeg,Notebook,Notebook,0.72744215,Notebook,0.98765856,Notebook,1.0
+data/cnn_test/test\Notebook\notebook24_jpeg.rf.624325e1ad70b0d72c2990adff0a0399.jpg,Notebook,Notebook,0.87598425,Notebook,0.9658382,Notebook,1.0
+data/cnn_test/test\Notebook\notebook25_jpeg.rf.a86062a860e1d10c1f9645b74287aaf1.jpg,Notebook,Notebook,0.928159,Notebook,0.99949634,Notebook,0.9999504089355469
+data/cnn_test/test\Notebook\notebook3_png.rf.d4869832e9ba294b3f04f5d86fd6044c.jpg,Notebook,Notebook,0.99717724,Notebook,0.9959459,Notebook,0.9999977350234985
+data/cnn_test/test\Notebook\notebook5_png.rf.d8d1fe6aded1f2984fccb6329728ef4e.jpg,Notebook,Notebook,0.9985372,Notebook,0.99996674,Notebook,1.0
+data/cnn_test/test\Notebook\notebook8.jpeg,Notebook,Notebook,0.9999571,Notebook,0.9999739,Notebook,1.0
+data/cnn_test/test\Notebook\notebook8_jpeg.rf.53a768181ad620c2fae8d1994ae4b993.jpg,Notebook,Notebook,0.99913245,Notebook,0.99752146,Notebook,1.0
+data/cnn_test/test\Notebook\notebook9.jpeg,Notebook,Notebook,0.94230855,Notebook,0.999796,Notebook,1.0
+data/cnn_test/test\Notebook\notebook_png.rf.86b10323ba668154ee599f69bfa65605.jpg,Notebook,Notebook,0.9987453,Notebook,0.999653,Notebook,1.0
+data/cnn_test/test\Pen\188P8OMGPYFV.jpg,Pen,Pen,0.98776895,Pen,0.99999774,Pen,0.999998927116394
+data/cnn_test/test\Pen\194SK5DO0WHY.jpg,Pen,Pen,0.97158784,Pen,0.9999584,Pen,0.9999923706054688
+data/cnn_test/test\Pen\20IGRB7VZ9JY.jpg,Pen,Pen,0.58027107,Pen,0.99995875,Pen,1.0
+data/cnn_test/test\Pen\25IA5I058LM8.jpg,Pen,Pen,0.96427435,Pen,0.99999964,Pen,1.0
+data/cnn_test/test\Pen\36OWGFFFGK11.jpg,Pen,Pen,0.9569553,Pen,0.9999994,Pen,1.0
+data/cnn_test/test\Pen\60B23MA0DE77.jpg,Pen,Mouse,0.7137681,Pen,0.91769314,Pen,0.9999947547912598
+data/cnn_test/test\Pen\64Z1LLFYELZI.jpg,Pen,Monitor,0.740917,Pen,0.9999883,Pen,0.9997698664665222
+data/cnn_test/test\Pen\6MXMK7BAISF6.jpg,Pen,Pen,0.51135826,Pen,0.99973124,Pen,0.9999761581420898
+data/cnn_test/test\Pen\6NO1VM6U9JIF.jpg,Pen,Coffee Mug,0.9039008,Pen,0.9043869,Pen,0.9932407140731812
+data/cnn_test/test\Pen\707HIB53D7VN.jpg,Pen,Pen,0.7336811,Pen,0.99999976,Pen,1.0
+data/cnn_test/test\Pen\76NIARZB0QME.jpg,Pen,Laptop,0.5571999,Pen,0.9995876,Pen,0.923841655254364
+data/cnn_test/test\Pen\7IT9TPH1LU9M.jpg,Pen,Monitor,0.9968959,Pen,0.9957384,Pen,0.9844310879707336
+data/cnn_test/test\Pen\8CO7EMEHCDEO.jpg,Pen,Coffee Mug,0.35036722,Pen,0.9999974,Pen,0.9999997615814209
+data/cnn_test/test\Pen\8JTHIQSPPSGD.jpg,Pen,Pen,0.98937184,Pen,1.0,Pen,1.0
+data/cnn_test/test\Pen\8JYNIO4Z8AFO.jpg,Pen,Monitor,0.98488843,Pen,0.99677616,Pen,0.9999998807907104
+data/cnn_test/test\Pen\92OWTBNH1RT6.jpg,Pen,Pen,0.8718214,Pen,0.99988675,Pen,1.0
+data/cnn_test/test\Pen\9JMC41NDZEBV.jpg,Pen,Pen,0.5920129,Pen,1.0,Pen,0.9999964237213135
+data/cnn_test/test\Pen\A0LJ9IYLM9DT.jpg,Pen,Monitor,0.8740653,Pen,0.9999871,Monitor,0.7151922583580017
+data/cnn_test/test\Pen\AFTEXT2FQ7BB.jpg,Pen,Pen,0.9840067,Pen,0.9999944,Pen,1.0
+data/cnn_test/test\Pen\AKA9Z5CXD855.jpg,Pen,Monitor,0.78866726,Pen,0.9976889,Pen,0.9995760321617126
+data/cnn_test/test\Pen\AQDUYSFUWHJT.jpg,Pen,Pen,0.9904203,Pen,0.9999205,Pen,0.9999910593032837
+data/cnn_test/test\Pen\AUKXILA1RDIA.jpg,Pen,Pen,0.52540857,Pen,0.9999999,Pen,0.9999991655349731
+data/cnn_test/test\Pen\B23CGBKFVNFO.jpg,Pen,Pen,0.9981433,Pen,0.99999976,Pen,1.0
+data/cnn_test/test\Pen\BBFILQ5BACWR.jpg,Pen,Pen,0.99728525,Pen,0.9999962,Pen,0.9999963045120239
+data/cnn_test/test\Pen\BIUIVX0HOSYF.jpg,Pen,Pen,0.42212406,Pen,0.99999833,Pen,0.9999996423721313
+data/cnn_test/test\Pen\BU2THN9O9XDG.jpg,Pen,Pen,0.96826214,Pen,0.9999335,Pen,1.0
+data/cnn_test/test\Pen\C3U1TJT1NY6M.jpg,Pen,Monitor,0.80803233,Pen,0.99999416,Pen,1.0
+data/cnn_test/test\Pen\DIUJ72U0W8DG.jpg,Pen,Pen,0.85606766,Pen,0.9999962,Pen,1.0
+data/cnn_test/test\Pen\DY8GC2NDB393.jpg,Pen,Pen,0.6126593,Pen,0.99977666,Pen,1.0
+data/cnn_test/test\Pen\E1N9K06FVX2V.jpg,Pen,Pen,0.937074,Pen,0.9995763,Pen,0.9999821186065674
+data/cnn_test/test\Pen\EBTKSIMQU0TZ.jpg,Pen,Pen,0.9970559,Pen,0.9999999,Pen,1.0
+data/cnn_test/test\Pen\IMG_20231102_123803.jpg,Pen,Pen,0.99988186,Pen,1.0,Pen,1.0
+data/cnn_test/test\Pen\IMG_20231102_123956.jpg,Pen,Pen,0.9996,Pen,0.99999976,Pen,0.9999996423721313
+data/cnn_test/test\Pen\IMG_20231102_124014.jpg,Pen,Pen,0.99983776,Pen,1.0,Pen,0.9999995231628418
+data/cnn_test/test\Pen\IMG_20231102_124129.jpg,Pen,Pen,0.99992,Pen,0.9999988,Pen,0.9999985694885254
+data/cnn_test/test\Pen\IMG_20231102_124135.jpg,Pen,Pen,0.9999219,Pen,0.99999857,Pen,0.9999831914901733
+data/cnn_test/test\Pen\IMG_20231102_125141.jpg,Pen,Pen,0.9993531,Pen,0.9993711,Pen,0.9999977350234985
+data/cnn_test/test\Pen\IMG_20231102_125157.jpg,Pen,Pen,0.9999604,Pen,0.9858628,Pen,0.9999855756759644
+data/cnn_test/test\Pen\IMG_20231102_125222.jpg,Pen,Pen,0.9995308,Pen,0.99998415,Pen,0.9998879432678223
+data/cnn_test/test\Pen\IMG_20231102_125327.jpg,Pen,Pen,0.99951434,Pen,0.9999995,Pen,0.9997053742408752
+data/cnn_test/test\Pen\IMG_20231102_125412.jpg,Pen,Pen,0.99866307,Pen,0.9999962,Pen,0.9999475479125977
+data/cnn_test/test\Pen\IMG_20231102_125548.jpg,Pen,Pen,0.9989202,Pen,0.9999963,Pen,0.9998563528060913
+data/cnn_test/test\Pen\IMG_20231102_125810.jpg,Pen,Pen,0.9994679,Pen,0.9999968,Pen,0.9999997615814209
+data/cnn_test/test\Pen\Image_10.jpg,Pen,Pen,1.0,Pen,0.9999969,Pen,1.0
+data/cnn_test/test\Pen\Image_13.jpg,Pen,Pen,1.0,Pen,0.9999925,Pen,1.0
+data/cnn_test/test\Pen\Image_22.jpg,Pen,Pen,0.43237177,Pen,0.9999553,Pen,0.9999998807907104
+data/cnn_test/test\Pen\Image_8.jpg,Pen,Pen,0.9999999,Pen,0.99999964,Pen,0.9999997615814209
+data/cnn_test/test\Pen\Pen_420.jpg,Pen,Pen,1.0,Pen,0.99998105,Pen,1.0
+data/cnn_test/test\Pen\Pen_424.jpg,Pen,Pen,0.9999888,Pen,0.99950814,Pen,0.998776376247406
+data/cnn_test/test\Pen\Pen_425.jpg,Pen,Pen,0.99998367,Pen,0.9999386,Pen,1.0
+data/cnn_test/test\Pen\Pen_431.jpg,Pen,Monitor,0.85354596,Pen,0.9999176,Pen,0.9999988079071045
+data/cnn_test/test\Pen\Pen_439.jpg,Pen,Pen,0.9784111,Pen,0.98669446,Pen,0.9999815225601196
+data/cnn_test/test\Pen\Pen_449.jpg,Pen,Pen,0.99928325,Pen,0.9995409,Pen,1.0
+data/cnn_test/test\Pen\Pen_475.jpg,Pen,Pen,0.6636825,Pen,0.9948559,Pen,0.9999884366989136
+data/cnn_test/test\Pen\Pen_479.jpg,Pen,Pen,0.6064596,Pen,0.9999987,Pen,0.9999701976776123
+data/cnn_test/test\Pen\Pen_485.jpg,Pen,Pen,0.9999949,Pen,0.99956626,Pen,1.0
+data/cnn_test/test\Pen\Pen_486.jpg,Pen,Pen,1.0,Pen,0.99997306,Pen,0.9999904632568359
+data/cnn_test/test\Pen\Pen_496.jpg,Pen,Coffee Mug,0.43567806,Pen,0.9999988,Pen,0.9850074648857117
+data/cnn_test/test\Pen\j.jpg,Pen,Pen,0.999691,Pen,0.99994624,Pen,0.999987006187439
+data/cnn_test/test\Pen\o.jpg,Pen,Pen,0.91048104,Pen,0.99999976,Pen,0.9999992847442627
+data/cnn_test/test\Pen\p.jpg,Pen,Pen,0.999683,Pen,0.9999912,Pen,1.0
+data/cnn_test/test\Pen\pen10_jpeg.rf.71f75fdb62823948c2d31cf9a8a6c0ac.jpg,Pen,Mouse,0.30463412,Pen,0.99998724,Pen,0.9998445510864258
+data/cnn_test/test\Pen\pen11_jpeg.rf.72b3626a0695e5b01c06abe84bfea38f.jpg,Pen,Pen,0.9994023,Pen,0.99999833,Pen,1.0
+data/cnn_test/test\Pen\pen13.jpeg,Pen,Pen,1.0,Pen,0.9999956,Pen,1.0
+data/cnn_test/test\Pen\pen14_jpeg.rf.0908e71cf28f7c3dcfa28b9c084fc90c.jpg,Pen,Pen,0.9999435,Pen,0.9999633,Pen,1.0
+data/cnn_test/test\Pen\pen15.jpeg,Pen,Pen,0.9999976,Pen,0.9999814,Pen,1.0
+data/cnn_test/test\Pen\pen16.jpeg,Pen,Pen,1.0,Pen,0.99999595,Pen,1.0
+data/cnn_test/test\Pen\pen17.jpeg,Pen,Pen,1.0,Pen,0.9999975,Pen,1.0
+data/cnn_test/test\Pen\pen19.jpeg,Pen,Pen,0.9131988,Pen,0.9999969,Pen,0.9999516010284424
+data/cnn_test/test\Pen\pen20_jpeg.rf.32c92b4f366bd40e3ffb2102c9e534e0.jpg,Pen,Pen,0.8669907,Pen,0.9979298,Pen,0.9999908208847046
+data/cnn_test/test\Pen\pen20_jpeg.rf.7186d44d0a679bf332a49a55e6416feb.jpg,Pen,Pen,0.6796192,Pen,0.9995491,Pen,0.9999901056289673
+data/cnn_test/test\Pen\pen22_jpeg.rf.835ba79b9f9767aa420d712e2236e8b5.jpg,Pen,Pen,0.999283,Pen,1.0,Pen,1.0
+data/cnn_test/test\Pen\pen25.jpeg,Pen,Pen,1.0,Pen,0.9998951,Pen,0.9996803998947144
+data/cnn_test/test\Pen\pen3_png.rf.56365e30d23374ed22c56f369a4873e1.jpg,Pen,Pen,1.0,Pen,0.9999931,Pen,1.0
+data/cnn_test/test\Pen\pen8_jpeg.rf.cbf7a87bddeed368e31cd84b8295a89e.jpg,Pen,Pen,0.9999993,Pen,0.9999863,Pen,0.9999998807907104
+data/cnn_test/test\Water bottle\H3025331bc6ea44cb920d05cfcfac92f7x_72_11zon.jpeg,Water bottle,Monitor,0.95012045,Water bottle,0.9998945,Water bottle,0.9999366998672485
+data/cnn_test/test\Water bottle\Hd6e5a8bef9e94fd4b5ad9fc7b693ed84n_73_11zon_jpeg.rf.fd88310064bf55fd52eb4825d3909003.jpg,Water bottle,Monitor,0.7928674,Water bottle,0.8956559,Water bottle,0.998857855796814
+data/cnn_test/test\Water bottle\IMG20221210152519_18_11zon.jpeg,Water bottle,Coffee Mug,0.41232464,Water bottle,0.9951984,Water bottle,0.9487495422363281
+data/cnn_test/test\Water bottle\IMG20221210210812_23_11zon.jpeg,Water bottle,Monitor,0.99832577,Water bottle,0.9861963,Coffee Mug,0.6970844268798828
+data/cnn_test/test\Water bottle\IMG20221226133447_30_11zon.jpeg,Water bottle,Pen,0.32223803,Water bottle,0.99755573,Water bottle,0.8693765997886658
+data/cnn_test/test\Water bottle\IMG_20221226_131312_11_11zon.jpeg,Water bottle,Notebook,0.5412605,Water bottle,0.99999285,Water bottle,0.9999996423721313
+data/cnn_test/test\Water bottle\IMG_9470.JPG_55_11zon.jpeg,Water bottle,Monitor,0.9996729,Water bottle,0.99999106,Water bottle,0.9999960660934448
+data/cnn_test/test\Water bottle\INbQDDgavbLjLXAcTiZU_478_11zon.jpeg,Water bottle,Water bottle,0.99958235,Water bottle,0.9999987,Water bottle,1.0
+data/cnn_test/test\Water bottle\J0H6QWF5WLN5.jpg,Water bottle,Coffee Mug,0.4041424,Water bottle,0.97138256,Water bottle,0.9999333620071411
+data/cnn_test/test\Water bottle\L4GBB6HTR5GF_aug.jpg,Water bottle,Pen,0.5891563,Pen,0.88030136,Mouse,0.999221920967102
+data/cnn_test/test\Water bottle\M1LVJ042SL7I.jpg,Water bottle,Monitor,0.5768188,Water bottle,0.9379722,Water bottle,0.7165274024009705
+data/cnn_test/test\Water bottle\QlX56rZcNalfxW4SNKcT_90_11zon.jpeg,Water bottle,Water bottle,0.99999976,Water bottle,0.9999987,Water bottle,1.0
+data/cnn_test/test\Water bottle\SXBVW5414ZUQ_aug.jpg,Water bottle,Pen,0.7853859,Mouse,0.5241733,Mouse,0.823280930519104
+data/cnn_test/test\Water bottle\Side-Tata-copper-water-800x783_94_11zon.jpeg,Water bottle,Water bottle,0.47506988,Water bottle,0.9998555,Water bottle,0.9998687505722046
+data/cnn_test/test\Water bottle\TAG3-1000-ml-Water-Bottle-SDL090608260-1-69a75_101_11zon.jpeg,Water bottle,Water bottle,0.91972494,Water bottle,0.99170333,Water bottle,0.9999954700469971
+data/cnn_test/test\Water bottle\TAG3-1000-ml-Water-Bottle-SDL090608260-1-69a75_101_11zon_jpeg.rf.52fd04db765f83e07a153908ba20e2e9.jpg,Water bottle,Water bottle,0.76478326,Water bottle,0.9985361,Water bottle,0.9999442100524902
+data/cnn_test/test\Water bottle\Water bottle_496.jpg,Water bottle,Water bottle,0.9124885,Water bottle,0.998765,Water bottle,1.0
+data/cnn_test/test\Water bottle\Water bottle_497.jpg,Water bottle,Monitor,0.99623954,Pen,0.99680954,Water bottle,0.8886567950248718
+data/cnn_test/test\Water bottle\Water bottle_499.jpg,Water bottle,Water bottle,0.99979657,Water bottle,0.9999957,Water bottle,1.0
+data/cnn_test/test\Water bottle\Water-plastic-bottle-isolated-on-transparent-background-PNG_png.rf.05c5275f5b62fa01b33b3678e84b63b9.jpg,Water bottle,Water bottle,0.9858828,Water bottle,0.9997131,Water bottle,1.0
+data/cnn_test/test\Water bottle\ZOHBKXFVNX09_aug.jpg,Water bottle,Monitor,0.77970946,Notebook,0.9995372,Notebook,0.5531856417655945
+data/cnn_test/test\Water bottle\half-empty-plastic-mineral-water-bottle-on-a-green-lawn-BREMD2_32_11zon.jpeg,Water bottle,Water bottle,0.99878937,Water bottle,0.99999976,Water bottle,0.9598182439804077
+data/cnn_test/test\Water bottle\images (12)_122_11zon.jpeg,Water bottle,Water bottle,0.99992156,Water bottle,0.9999809,Water bottle,1.0
+data/cnn_test/test\Water bottle\images (21)_127_11zon.jpeg,Water bottle,Keyboard,0.38067666,Water bottle,0.9989619,Water bottle,1.0
+data/cnn_test/test\Water bottle\images (4)_11_11zon.jpeg,Water bottle,Pen,0.70989525,Water bottle,0.9959055,Pen,0.9657387733459473
+data/cnn_test/test\Water bottle\images (5)_43_11zon.jpeg,Water bottle,Monitor,0.73104846,Water bottle,0.9999254,Water bottle,0.9999992847442627
+data/cnn_test/test\Water bottle\images-1-_117_11zon_jpeg.rf.790b3eb872baea55633afdfd642e1dae.jpg,Water bottle,Water bottle,0.9999993,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\images119_203_11zon_jpeg.rf.f4c46d73a3ded7c3d1ac38066480f9fa.jpg,Water bottle,Water bottle,0.99999213,Water bottle,0.9999994,Water bottle,1.0
+data/cnn_test/test\Water bottle\images136_72_11zon.jpeg,Water bottle,Monitor,0.6640337,Monitor,0.4420638,Coffee Mug,0.45175451040267944
+data/cnn_test/test\Water bottle\images147_77_11zon.jpeg,Water bottle,Monitor,0.99957484,Pen,0.482583,Pen,0.7971566915512085
+data/cnn_test/test\Water bottle\images190_251_11zon.jpeg,Water bottle,Water bottle,0.9990368,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\images190_79_11zon.jpeg,Water bottle,Water bottle,0.98589754,Water bottle,0.98639977,Water bottle,0.9974051117897034
+data/cnn_test/test\Water bottle\images198_255_11zon.jpeg,Water bottle,Water bottle,0.9372168,Water bottle,0.99986315,Water bottle,1.0
+data/cnn_test/test\Water bottle\images213_262_11zon_jpeg.rf.4cb5fb3e6054b265a677a98781948829.jpg,Water bottle,Water bottle,0.9998809,Water bottle,1.0,Water bottle,0.9999996423721313
+data/cnn_test/test\Water bottle\images223_268_11zon_jpeg.rf.b1dda5a4535c834e37c79b62691bf789.jpg,Water bottle,Water bottle,0.93331957,Water bottle,0.9999999,Water bottle,0.9999995231628418
+data/cnn_test/test\Water bottle\images235_274_11zon_jpeg.rf.e8107b17520efb1bbbde3d9555822246.jpg,Water bottle,Water bottle,0.8825002,Water bottle,0.9999995,Water bottle,1.0
+data/cnn_test/test\Water bottle\images271_296_11zon.jpeg,Water bottle,Monitor,0.9564306,Water bottle,0.99999845,Water bottle,1.0
+data/cnn_test/test\Water bottle\images276_298_11zon.jpeg,Water bottle,Water bottle,0.99999607,Water bottle,0.9999883,Water bottle,1.0
+data/cnn_test/test\Water bottle\images277_299_11zon_jpeg.rf.19c68d8812f35c38fe9fdaa8245f5373.jpg,Water bottle,Water bottle,0.9995586,Water bottle,0.99999535,Water bottle,1.0
+data/cnn_test/test\Water bottle\images293_308_11zon_jpeg.rf.94bdedda9937485c7c639ea4e767e430.jpg,Water bottle,Water bottle,0.91224647,Water bottle,0.99929833,Water bottle,1.0
+data/cnn_test/test\Water bottle\images312_322_11zon.jpeg,Water bottle,Water bottle,0.99996316,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\images367_358_11zon.jpeg,Water bottle,Coffee Mug,0.5535059,Water bottle,0.9992404,Water bottle,0.9137710332870483
+data/cnn_test/test\Water bottle\images367_358_11zon_jpeg.rf.f957cff440b212f4dca9417d11ff59ce.jpg,Water bottle,Water bottle,0.9550397,Water bottle,0.9999994,Water bottle,1.0
+data/cnn_test/test\Water bottle\images38_152_11zon.jpeg,Water bottle,Water bottle,0.31912825,Water bottle,0.99998415,Water bottle,1.0
+data/cnn_test/test\Water bottle\images527_449_11zon_jpeg.rf.f9e97fd282bddc060fb725015b3c85fd.jpg,Water bottle,Water bottle,0.6202176,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\images52_163_11zon_jpeg.rf.a5d8a48cce00175f2d8a4cc23d538bdd.jpg,Water bottle,Water bottle,0.97104645,Water bottle,1.0,Water bottle,0.9999990463256836
+data/cnn_test/test\Water bottle\images56_77_11zon_jpeg.rf.7cd97c461936d84f1d461d5465bb335c.jpg,Water bottle,Water bottle,0.9994056,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\images5_131_11zon.jpeg,Water bottle,Water bottle,0.9979284,Water bottle,0.99999976,Water bottle,1.0
+data/cnn_test/test\Water bottle\images65_169_11zon_jpeg.rf.aedff1b48272ce546c212becdca0ec0c.jpg,Water bottle,Water bottle,0.9582404,Water bottle,0.9999957,Water bottle,1.0
+data/cnn_test/test\Water bottle\images73_175_11zon.jpeg,Water bottle,Water bottle,0.9999926,Water bottle,0.99999964,Water bottle,1.0
+data/cnn_test/test\Water bottle\kingfisher-250ml-250x250_png.rf.5a975c4b01f61d5988501838e1e79ca2.jpg,Water bottle,Water bottle,0.67564154,Water bottle,0.99993896,Water bottle,1.0
+data/cnn_test/test\Water bottle\lastic-water-bottle-black-and-white-isolated-white-background-for-1700327974_81_11zon.jpeg,Water bottle,Coffee Mug,0.62044746,Water bottle,0.99985886,Water bottle,0.999981164932251
+data/cnn_test/test\Water bottle\o02MbFGeigvAvJ38657f_84_11zon.jpeg,Water bottle,Water bottle,0.99999976,Water bottle,0.9999975,Water bottle,1.0
+data/cnn_test/test\Water bottle\opened-water-bottle-4222358_59_11zon.jpeg,Water bottle,Coffee Mug,0.511561,Water bottle,0.9999995,Water bottle,0.9999988079071045
+data/cnn_test/test\Water bottle\packaged-water-pepsico-coca-cola-bisleri-have-valid-license_499_11zon.jpeg,Water bottle,Water bottle,0.9995602,Water bottle,0.999998,Water bottle,1.0
+data/cnn_test/test\Water bottle\plastic-bottle-water-half-full-reflective-surface-107565079_62_11zon.jpeg,Water bottle,Water bottle,0.8232012,Water bottle,0.99999106,Water bottle,1.0
+data/cnn_test/test\Water bottle\saaral-mineral-drinking-water-packed-in-small-sized-plastic-bottles-792_93_11zon.jpeg,Water bottle,Pen,0.69324076,Water bottle,0.9774024,Water bottle,0.9350593090057373
+data/cnn_test/test\Water bottle\small-green-water-bottle-glass-tumbler-half-filled-close-up-isolated-white-background-210406391_68_11zon.jpeg,Water bottle,Monitor,0.9399718,Water bottle,0.9990239,Water bottle,0.9833866953849792
+data/cnn_test/test\Water bottle\small-water-bottle-clear-drinking-cold-stock-photo_csp51910427_97_11zon.jpeg,Water bottle,Water bottle,0.9983878,Water bottle,0.9994593,Water bottle,0.8212306499481201
+data/cnn_test/test\Water bottle\speed-water-bottle-1-liter-390-w300_98_11zon.jpeg,Water bottle,Monitor,0.9947606,Water bottle,0.9999994,Water bottle,0.9996601343154907
+data/cnn_test/test\Water bottle\springh-well-water-500x500_513_11zon.jpeg,Water bottle,Water bottle,0.99999964,Water bottle,0.99999976,Water bottle,1.0
+data/cnn_test/test\Water bottle\stock-photo-blue-transparent-plastic-bottles-of-water-isolated-on-white-background-360717152_99_11zon.jpeg,Water bottle,Water bottle,0.99995255,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\stock-photo-different-size-bisleri-water-bottle-1666941496_516_11zon.jpeg,Water bottle,Water bottle,0.9999993,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\stock-photo-full-water-bottle-137702042_100_11zon_jpeg.rf.92f36a196ccec9f03750d7a511908bf6.jpg,Water bottle,Water bottle,0.99970263,Water bottle,1.0,Water bottle,1.0
+data/cnn_test/test\Water bottle\transparent-plastic-drinking-water-bottle-lid-white-background-171190125_104_11zon.jpeg,Water bottle,Water bottle,0.9433002,Water bottle,0.99999845,Water bottle,0.9999710321426392
+data/cnn_test/test\Water bottle\transparent-water-bottle-isolated-white-background_79161-306_106_11zon_jpeg.rf.5d4c1914f705ca1637a2097f6587b51e.jpg,Water bottle,Water bottle,0.96025014,Water bottle,0.9997869,Water bottle,1.0
+data/cnn_test/test\Water bottle\unnamed (11)_14_11zon.jpeg,Water bottle,Coffee Mug,0.44510564,Water bottle,0.85796773,Water bottle,0.9997830986976624
+data/cnn_test/test\Water bottle\unnamed (14)_7_11zon.jpeg,Water bottle,Monitor,0.90419126,Water bottle,0.8985298,Water bottle,0.9849439263343811
+data/cnn_test/test\Water bottle\unnamed (15)_8_11zon.jpeg,Water bottle,Monitor,0.79425067,Water bottle,0.99723816,Water bottle,0.9999816417694092
+data/cnn_test/test\Water bottle\unnamed (17)_10_11zon.jpeg,Water bottle,Monitor,0.9958916,Pen,0.8637702,Laptop,0.44500991702079773
+data/cnn_test/test\Water bottle\unnamed (2)_35_11zon.jpeg,Water bottle,Notebook,0.585916,Water bottle,0.9999174,Water bottle,0.9999986886978149
+data/cnn_test/test\Water bottle\unnamed (5)_38_11zon.jpeg,Water bottle,Water bottle,0.27026528,Water bottle,0.9994906,Water bottle,0.9999967813491821
+data/cnn_test/test\Water bottle\unnamed_43_11zon.jpeg,Water bottle,Notebook,0.53677905,Water bottle,0.9999875,Water bottle,0.9999991655349731
+data/cnn_test/test\Water bottle\water-6323294_1280.png,Water bottle,Monitor,0.6779751,Water bottle,0.9995665,Water bottle,0.33340364694595337
+data/cnn_test/test\Water bottle\water-bottle-plastic-bottle-stock-photography-plastic-water-bottle-11563100205ejtx5zwj5b.png,Water bottle,Water bottle,0.99980396,Water bottle,0.99850357,Water bottle,1.0
