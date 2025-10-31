@@ -28,8 +28,7 @@ def load_models():
         baseline_class_names = np.load(os.path.join(MODELS_DIR, "class_names.npy"), allow_pickle=True)
 
         transfer_model = load_model(os.path.join(MODELS_DIR, "improved_cnn_model.h5"))
-        with open(os.path.join(MODELS_DIR, "class_names.pkl"), "rb") as f:
-            transfer_class_names = pickle.load(f)
+        transfer_class_names = np.load(os.path.join(MODELS_DIR, "class_names.npy"), allow_pickle=True)
 
         yolo_model = YOLO(os.path.join(MODELS_DIR, "yolo_cls_office_goods.pt"))
         try:
